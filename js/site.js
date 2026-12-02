@@ -9,7 +9,7 @@ const CONFIG = {
     appStore: '', //   ex: 'https://apps.apple.com/br/app/...'
     googlePlay: '', // ex: 'https://play.google.com/store/apps/details?id=...'
     webApp: 'https://victorinofinance.netlify.app/financa',
-    whatsapp: '', //   só números, com DDI e DDD. ex: '5527999998888'
+    whatsapp: '5527992692229', // só números, com DDI e DDD
     privacidade: 'https://victorinofinance.netlify.app/privacidade',
     termos: 'https://victorinofinance.netlify.app/termos',
     excluirConta: 'https://victorinofinance.netlify.app/excluir-conta',
