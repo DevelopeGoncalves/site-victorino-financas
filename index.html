@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="pt-BR" class="sem-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Victorino Finanças · Seu dinheiro no controle, sem planilha</title>
+    <meta
+      name="description"
+      content="App de finanças pessoais e da família: lance gastos em segundos, saiba quanto pode gastar por dia, controle cartões, contas fixas, metas e orçamento. Teste grátis por 7 dias."
+    />
+    <meta name="theme-color" content="#050506" />
+    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png" />
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+
+    <!-- compartilhamento (WhatsApp, Instagram, Facebook) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Victorino Finanças · Seu dinheiro no controle" />
+    <meta property="og:description" content="Gastos, cartões, contas fixas, metas e orçamento num app só, para você e sua família. 7 dias grátis." />
+    <meta property="og:image" content="img/compartilhar.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/estilo.css" />
+  </head>
+  <body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+    <!-- ================================================================ TOPO -->
+    <header class="topo" id="topo">
+      <div class="container topo-linha">
+        <a class="marca" href="#inicio" aria-label="Victorino Finanças, início">
+          <img src="img/icone.png" alt="" width="36" height="36" />
+          <span>Victorino <b>Finanças</b></span>
+        </a>
+        <nav class="menu" id="menu" aria-label="Seções do site">
+          <a href="#funcionalidades">Funcionalidades</a>
+          <a href="#familia">Família</a>
+          <a href="#como-funciona">Como funciona</a>
+          <a href="#planos">Planos</a>
+          <a href="#duvidas">Dúvidas</a>
+          <a class="btn btn-primario btn-menu" href="#baixar">Baixar o app</a>
+        </nav>
+        <button class="menu-botao" id="menuBotao" type="button" aria-label="Abrir o menu" aria-expanded="false" aria-controls="menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <!-- ================================================================ HERÓI -->
+      <section class="heroi" id="inicio">
+        <div class="brilho brilho-1" aria-hidden="true"></div>
+        <div class="brilho brilho-2" aria-hidden="true"></div>
+        <div class="container heroi-grade">
+          <div class="heroi-texto">
+            <span class="selo"><span class="ponto"></span> 7 dias grátis com tudo liberado</span>
+            <h1>Seu dinheiro <span class="destaque">no controle</span>, sem planilha.</h1>
+            <p class="heroi-sub">
+              Lance um gasto em dois toques e veja na hora <strong>quanto ainda pode gastar por dia</strong>. Cartões, contas fixas, metas e orçamento num app só, para você e
+              para a sua família.
+            </p>
+            <div class="lojas" data-lojas>
+              <a class="loja" href="#" data-link="appStore" aria-label="Baixar na App Store">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.62c-.02-2.36 1.93-3.5 2.02-3.55-1.1-1.61-2.81-1.83-3.42-1.86-1.45-.15-2.84.86-3.57.86-.74 0-1.88-.84-3.09-.82-1.59.02-3.06.93-3.88 2.35-1.66 2.87-.42 7.12 1.19 9.45.79 1.14 1.73 2.42 2.96 2.38 1.19-.05 1.64-.77 3.08-.77 1.43 0 1.84.77 3.09.74 1.28-.02 2.09-1.16 2.87-2.31.9-1.32 1.27-2.6 1.29-2.67-.03-.01-2.48-.95-2.54-3.8zM14.02 5.65c.65-.8 1.1-1.9.98-3-.95.04-2.1.64-2.78 1.43-.61.7-1.14 1.83-1 2.91 1.06.08 2.14-.54 2.8-1.34z" /></svg>
+                <span><small>Baixar na</small>App Store</span>
+              </a>
+              <a class="loja" href="#" data-link="googlePlay" aria-label="Disponível no Google Play">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.3c-.2.2-.3.6-.3 1v17.4c0 .4.1.8.3 1l9.7-9.7L3.6 2.3zm10.8 10.8 2.6 2.6-11.4 6.5 8.8-9.1zm0-2.2L5.6 1.8 17 8.3l-2.6 2.6zm3.6-2 3.1 1.8c.9.5.9 1.4 0 1.9L18 14.4l-2.8-2.8L18 8.9z" /></svg>
+                <span><small>Disponível no</small>Google Play</span>
+              </a>
+            </div>
+            <p class="heroi-nota">
+              Também funciona no navegador do computador. <a href="#" data-link="webApp">Usar pelo navegador →</a>
+            </p>
+            <ul class="heroi-provas">
+              <li><b>2 toques</b><span>para lançar um gasto</span></li>
+              <li><b>R$ por dia</b><span>quanto ainda dá para gastar</span></li>
+              <li><b>Família</b><span>cada um no seu login</span></li>
+            </ul>
+          </div>
+
+          <div class="heroi-visual" aria-label="Telas do aplicativo Victorino Finanças">
+            <figure class="celular celular-frente">
+              <img src="img/tela-inicio.webp" alt="Tela inicial: valor livre para gastar no mês, gestor diário e contas fixas" width="390" height="844" fetchpriority="high" />
+            </figure>
+            <figure class="celular celular-tras" aria-hidden="true">
+              <img src="img/tela-lancar.webp" alt="" width="390" height="844" />
+            </figure>
+            <div class="flutua flutua-1" aria-hidden="true">
+              <span class="flutua-icone"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 5a2 2 0 1 1 4 0a7 7 0 0 1 4 6v3a4 4 0 0 0 2 3h-16a4 4 0 0 0 2 -3v-3a7 7 0 0 1 4 -6"/><path d="M9 17v1a3 3 0 0 0 6 0v-1"/></svg></span>
+              <span><b>Maria lançou um gasto</b><small>Mercado · R$ 45,00</small></span>
+            </div>
+            <div class="flutua flutua-2" aria-hidden="true">
+              <span class="flutua-icone verde"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5l10 -10"/></svg></span>
+              <span><b>Luz paga</b><small>4 de 5 contas fixas pagas</small></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================ FAIXA DE VANTAGENS -->
+      <section class="faixa" aria-label="Vantagens">
+        <div class="container faixa-grade">
+          <div><span class="faixa-icone"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9a1 1 0 0 1 1 -1h16a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1z"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0 -5a4.8 8 0 0 1 4.5 5a4.8 8 0 0 1 4.5 -5a2.5 2.5 0 0 1 0 5"/></svg></span><b>7 dias grátis</b><small>com o plano Completo</small></div>
+          <div><span class="faixa-icone"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"/><path d="M5.7 5.7l12.6 12.6"/></svg></span><b>Sem anúncios</b><small>nada atrapalhando você</small></div>
+          <div><span class="faixa-icone"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2z"/><path d="M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0"/><path d="M8 11v-4a4 4 0 1 1 8 0v4"/></svg></span><b>Dados separados</b><small>cada conta só vê o que é dela</small></div>
+          <div><span class="faixa-icone"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 9a1 1 0 0 1 1 -1h6a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-6a1 1 0 0 1 -1 -1z"/><path d="M18 8v-3a1 1 0 0 0 -1 -1h-13a1 1 0 0 0 -1 1v12a1 1 0 0 0 1 1h9"/><path d="M16 9h2"/></svg></span><b>Celular e computador</b><small>iPhone, Android e navegador</small></div>
+        </div>
+      </section>
+
+      <!-- ================================================================ FUNCIONALIDADES -->
+      <section class="secao" id="funcionalidades">
+        <div class="container">
+          <header class="secao-topo revelar">
+            <span class="rotulo">Funcionalidades</span>
+            <h2>Tudo o que você precisa para saber para onde vai o dinheiro</h2>
+            <p>Feito para quem quer controle de verdade sem perder tempo. Você lança, o app organiza, soma e avisa.</p>
+          </header>
+
+          <!-- 1 -->
+          <article class="recurso revelar">
+            <div class="recurso-texto">
+              <span class="recurso-num">01</span>
+              <h3>Quanto você ainda pode gastar, todo dia</h3>
+              <p>
+                A tela inicial mostra o <strong>Valor Livre</strong> do mês: o que entrou, menos o que já saiu e as contas fixas que ainda vão vencer. O <strong>Gestor
+                Diário</strong> divide esse valor pelos dias que faltam e diz quanto dá para gastar hoje sem apertar no fim do mês.
+              </p>
+              <ul class="lista-ok">
+                <li>Valor livre já descontando as contas que ainda vão sair</li>
+                <li>Limite por dia que se ajusta sozinho</li>
+                <li>Botão de olho para esconder os valores em público</li>
+              </ul>
+            </div>
+            <figure class="celular"><img src="img/tela-inicio.webp" alt="Valor livre para gastar, gestor diário e contas fixas do mês" width="390" height="844" loading="lazy" /></figure>
+          </article>
+
+          <!-- 2 -->
+          <article class="recurso recurso-inverso revelar">
+            <div class="recurso-texto">
+              <span class="recurso-num">02</span>
+              <h3>Lançar um gasto leva dois toques</h3>
+              <p>Toque na categoria, digite o valor no teclado grande e pronto. Nada de formulário comprido: o app já sabe a data, a conta e o tipo.</p>
+              <ul class="lista-ok">
+                <li>Categorias prontas (mercado, alimentação, saúde, lazer...) e as suas</li>
+                <li>Gasto no cartão, parcelado, a pagar ou já pago</li>
+                <li>Entradas: salário, freela, Pix, vendas</li>
+              </ul>
+            </div>
+            <figure class="celular"><img src="img/tela-lancar.webp" alt="Teclado para lançar o valor de um gasto no mercado" width="390" height="844" loading="lazy" /></figure>
+          </article>
+
+          <!-- 3 -->
+          <article class="recurso revelar">
+            <div class="recurso-texto">
+              <span class="recurso-num">03</span>
+              <h3>Contas fixas e calendário de vencimentos</h3>
+              <p>
+                Aluguel, luz, internet, escola, financiamento: cadastre uma vez e acompanhe todo mês o que já foi pago e o que falta. O calendário mostra o que vence em cada dia
+                e o celular avisa antes.
+              </p>
+              <ul class="lista-ok">
+                <li>Contas fixas com “pago” em um toque</li>
+                <li>Parcelas com quanto já foi pago e quanto falta</li>
+                <li>Aviso no celular a partir de 3 dias antes de vencer</li>
+              </ul>
+            </div>
+            <figure class="celular"><img src="img/tela-calendario.webp" alt="Calendário do mês com dias de vencimento e próximas contas" width="390" height="844" loading="lazy" /></figure>
+          </article>
+
+          <!-- 4 -->
+          <article class="recurso recurso-inverso revelar">
+            <div class="recurso-texto">
+              <span class="recurso-num">04</span>
+              <h3>Cartões de crédito sem susto na fatura</h3>
+              <p>Cada compra no cartão cai na fatura certa, com o dia de fechamento e de vencimento. Você vê a fatura do mês, as próximas e quanto do limite já usou.</p>
+              <ul class="lista-ok">
+                <li>Vários cartões, cada um com a sua fatura</li>
+                <li>Compras parceladas distribuídas nos próximos meses</li>
+                <li>Pagar a fatura escolhendo de qual conta saiu</li>
+              </ul>
+            </div>
+            <figure class="celular"><img src="img/tela-cartao.webp" alt="Fatura do cartão de crédito com valor, limite e vencimento" width="390" height="844" loading="lazy" /></figure>
+          </article>
+
+          <!-- 5 -->
+          <article class="recurso revelar">
+            <div class="recurso-texto">
+              <span class="recurso-num">05</span>
+              <h3>Todas as contas e bancos num lugar só</h3>
+              <p>Carteira, conta corrente, poupança: veja o saldo de cada uma e o total. Transfira entre elas, importe o extrato do banco ou conecte o banco pelo Open Finance.</p>
+              <ul class="lista-ok">
+                <li>Saldo somado de todas as contas</li>
+                <li>Transferências entre contas</li>
+                <li>Importar extrato e conectar o banco (Open Finance)</li>
+              </ul>
+            </div>
+            <figure class="celular"><img src="img/tela-contas.webp" alt="Minhas contas com saldo total, carteira, banco e poupança" width="390" height="844" loading="lazy" /></figure>
+          </article>
+
+          <!-- 6 -->
+          <article class="recurso recurso-inverso revelar">
+            <div class="recurso-texto">
+              <span class="recurso-num">06</span>
+              <h3>Orçamento que se monta sozinho</h3>
+              <p>
+                O app olha a sua média de gastos e sugere um limite para cada categoria. Você acompanha quanto ainda pode gastar no mercado, no lazer, na alimentação, e ajusta
+                quando quiser.
+              </p>
+              <ul class="lista-ok">
+                <li>Orçamento sugerido pela sua própria média</li>
+                <li>Barra de cada categoria: quanto foi e quanto falta</li>
+                <li>Metas com prazo e reserva de emergência</li>
+              </ul>
+            </div>
+            <figure class="celular"><img src="img/tela-orcamento.webp" alt="Orçamento por categoria com limite, gasto e sugestão" width="390" height="844" loading="lazy" /></figure>
+          </article>
+
+          <!-- 7 -->
+          <article class="recurso revelar">
+            <div class="recurso-texto">
+              <span class="recurso-num">07</span>
+              <h3>Relatórios claros, sem precisar entender de finanças</h3>
+              <p>Quanto entrou, quanto saiu, para onde foi. Gráficos do mês, fluxo de caixa e a comparação com o mês anterior: gastou mais ou menos em cada categoria.</p>
+              <ul class="lista-ok">
+                <li>Renda, fixas, variáveis e cartão lado a lado</li>
+                <li>Evolução dos gastos ao longo do mês</li>
+                <li>Comparar meses e ver o que mudou</li>
+              </ul>
+            </div>
+            <figure class="celular"><img src="img/tela-relatorio.webp" alt="Relatório do mês com renda, fixas, gastos e gráfico" width="390" height="844" loading="lazy" /></figure>
+          </article>
+
+          <!-- mais recursos -->
+          <div class="grade-mais revelar">
+            <div class="mini">
+              <span class="mini-icone"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 18a2 2 0 0 1 2 2a2 2 0 0 1 2 -2a2 2 0 0 1 -2 -2a2 2 0 0 1 -2 2zm0 -12a2 2 0 0 1 2 2a2 2 0 0 1 2 -2a2 2 0 0 1 -2 -2a2 2 0 0 1 -2 2zm-7 12a6 6 0 0 1 6 -6a6 6 0 0 1 -6 -6a6 6 0 0 1 -6 6a6 6 0 0 1 6 6z"/></svg></span>
+              <h4>Assistente com IA</h4>
+              <p>Pergunte “quanto gastei no mercado?” ou “como quito minha dívida?” e receba a resposta com os seus números.</p>
+            </div>
+            <div class="mini">
+              <span class="mini-icone"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v4a1 1 0 0 0 1 1h4"/><path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2z"/><path d="M9 9h1"/><path d="M9 13h6"/><path d="M9 17h6"/></svg></span>
+              <h4>Extrato completo</h4>
+              <p>Tudo o que entrou e saiu, dia a dia, com busca, filtros e quem lançou cada item.</p>
+            </div>
+            <div class="mini">
+              <span class="mini-icone"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"/><path d="M7 12a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"/><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"/></svg></span>
+              <h4>Metas e reserva</h4>
+              <p>Guarde dinheiro para a viagem, o carro ou a reserva de emergência e veja quanto falta.</p>
+            </div>
+            <div class="mini">
+              <span class="mini-icone"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572"/></svg></span>
+              <h4>Dízimo e ofertas</h4>
+              <p>Calcula os 10% da renda de cada pessoa e marca o que já foi entregue no mês.</p>
+            </div>
+            <div class="mini">
+              <span class="mini-icone"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.9 7a8 8 0 0 1 1.1 5v1a6 6 0 0 0 .8 3"/><path d="M8 11a4 4 0 0 1 8 0v1a10 10 0 0 0 2 6"/><path d="M12 11v2a14 14 0 0 0 2.5 8"/><path d="M8 15a18 18 0 0 0 1.8 6"/><path d="M4.9 19a22 22 0 0 1 -.9 -7v-1a8 8 0 0 1 12 -6.95"/></svg></span>
+              <h4>Digital e Face ID</h4>
+              <p>Abra o app com a digital ou o rosto, sem digitar a senha toda vez.</p>
+            </div>
+            <div class="mini">
+              <span class="mini-icone"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.173 14.83a4 4 0 1 1 5.657 -5.657"/><path d="M11.294 12.707l.174 .247a7.5 7.5 0 0 0 8.845 2.492a9 9 0 0 1 -14.671 2.914"/><path d="M3 12h1"/><path d="M12 3v1"/><path d="M5.6 5.6l.7 .7"/><path d="M3 21l18 -18"/></svg></span>
+              <h4>Tema escuro e claro</h4>
+              <p>Do jeito que for mais confortável para os seus olhos, de dia ou de noite.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================ FAMÍLIA -->
+      <section class="secao secao-escura" id="familia">
+        <div class="container familia-grade">
+          <div class="familia-texto revelar">
+            <span class="rotulo">Para a família</span>
+            <h2>O casal (ou o sócio) no mesmo controle, cada um no seu login</h2>
+            <p>
+              Convide quem divide as contas com você. Cada pessoa entra com o próprio e-mail e senha, lança do próprio celular, e todos veem o mesmo saldo, as mesmas contas e
+              as mesmas metas.
+            </p>
+            <ul class="lista-ok">
+              <li><b>Aviso na hora:</b> quando alguém lança um gasto, o outro recebe no celular</li>
+              <li><b>Quem fez o quê:</b> cada lançamento mostra quem lançou</li>
+              <li><b>Privado:</b> os avisos e os dados ficam só entre vocês, nenhuma outra conta vê</li>
+              <li><b>2 pessoas incluídas</b> em todos os planos (precisa de mais? fale com a gente)</li>
+            </ul>
+          </div>
+          <div class="familia-visual revelar">
+            <figure class="celular"><img src="img/tela-fixas.webp" alt="Entradas, contas fixas pagas e o dízimo de cada pessoa da família (Você e Maria)" width="390" height="844" loading="lazy" /></figure>
+            <div class="avisos-pilha" aria-hidden="true">
+              <div class="aviso-cel"><span class="aviso-app"></span><span><b>Maria lançou um gasto</b><small>Farmácia · R$ 38,90</small></span><em>agora</em></div>
+              <div class="aviso-cel"><span class="aviso-app"></span><span><b>Você pagou: Internet</b><small>R$ 120,00</small></span><em>5 min</em></div>
+              <div class="aviso-cel"><span class="aviso-app"></span><span><b>Fatura Cartão Roxo vence amanhã</b><small>R$ 1.254,30 · toque para ver</small></span><em>08:00</em></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================ COMO FUNCIONA -->
+      <section class="secao" id="como-funciona">
+        <div class="container">
+          <header class="secao-topo revelar">
+            <span class="rotulo">Como funciona</span>
+            <h2>Em 3 minutos você já está usando</h2>
+          </header>
+          <ol class="passos revelar">
+            <li>
+              <span class="passo-num">1</span>
+              <h3>Baixe e crie sua conta</h3>
+              <p>Na App Store, no Google Play ou pelo navegador. Só nome, e-mail, WhatsApp e senha.</p>
+            </li>
+            <li>
+              <span class="passo-num">2</span>
+              <h3>Responda 3 perguntas</h3>
+              <p>Pessoa física ou empresa, o que você paga, seus bancos. O app já monta as categorias e contas certas para você.</p>
+            </li>
+            <li>
+              <span class="passo-num">3</span>
+              <h3>Lance e acompanhe</h3>
+              <p>Use tudo liberado por 7 dias. Gostou? Escolha o plano anual e continue com os seus dados do jeito que estão.</p>
+            </li>
+          </ol>
+          <div class="passos-video revelar">
+            <figure class="celular celular-pequeno"><img src="img/tela-plano.webp" alt="Orçamento do mês por categoria e parcelas" width="390" height="844" loading="lazy" /></figure>
+            <figure class="celular celular-pequeno"><img src="img/tela-extrato.webp" alt="Extrato com os lançamentos de cada dia" width="390" height="844" loading="lazy" /></figure>
+            <figure class="celular celular-pequeno"><img src="img/tela-contas.webp" alt="Saldo de todas as contas" width="390" height="844" loading="lazy" /></figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================ PLANOS -->
+      <section class="secao secao-escura" id="planos">
+        <div class="container">
+          <header class="secao-topo revelar">
+            <span class="rotulo">Planos</span>
+            <h2>Um preço por ano, sem mensalidade e sem surpresa</h2>
+            <p>Comece com <strong>7 dias grátis do plano Completo</strong>. Não pedimos cartão para testar. No fim do teste você escolhe o plano que faz sentido para você.</p>
+          </header>
+
+          <div class="planos revelar">
+            <!-- Essencial -->
+            <article class="plano">
+              <h3>Essencial</h3>
+              <p class="plano-resumo">Tudo para organizar o dinheiro</p>
+              <div class="preco">
+                <span class="preco-valor" data-preco="essencial">R$ 319</span><span class="preco-ano">/ano</span>
+              </div>
+              <p class="preco-mes">equivale a <b data-preco-mes="essencial">R$ 26,58</b> por mês</p>
+              <a class="btn btn-contorno btn-cheio" href="#baixar">Testar 7 dias grátis</a>
+              <ul class="plano-lista">
+                <li class="sim">App completo: contas, cartões, contas fixas, orçamento e metas</li>
+                <li class="sim">Família: 2 pessoas, cada uma no seu login</li>
+                <li class="sim">Avisos no celular (vencimentos e lançamentos da família)</li>
+                <li class="sim">Conectar o banco (Open Finance) e importar extrato</li>
+                <li class="sim">Assistente do app ilimitado (dúvidas e seus números)</li>
+                <li class="sim">IA: 5 perguntas por dia</li>
+                <li class="nao">Estrategista: planos e análises sob medida</li>
+                <li class="nao">Relatório do mês com o que melhorar</li>
+                <li class="nao">Alertas inteligentes antes de estourar</li>
+              </ul>
+            </article>
+
+            <!-- Completo -->
+            <article class="plano plano-destaque">
+              <span class="plano-fita">Mais completo</span>
+              <h3>Completo</h3>
+              <p class="plano-resumo">Uma IA cuidando das suas finanças</p>
+              <div class="preco">
+                <span class="preco-valor" data-preco="completo">R$ 399</span><span class="preco-ano">/ano</span>
+              </div>
+              <p class="preco-mes">equivale a <b data-preco-mes="completo">R$ 33,25</b> por mês</p>
+              <a class="btn btn-primario btn-cheio" href="#baixar">Testar 7 dias grátis</a>
+              <ul class="plano-lista">
+                <li class="sim"><b>Tudo do Essencial</b></li>
+                <li class="sim">IA: 50 perguntas por dia</li>
+                <li class="sim">Estrategista: 10 análises por mês (dívidas, metas, economia)</li>
+                <li class="sim">Relatório do mês com o que melhorar</li>
+                <li class="sim">Alertas inteligentes (“no ritmo atual, o mercado estoura dia 22”)</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="como-pagar revelar">
+            <div>
+              <h4>Como funciona o pagamento</h4>
+              <p>
+                O plano é <b>anual</b>: você paga uma vez e usa o ano todo. O pagamento é feito direto com a nossa equipe (Pix, cartão ou boleto), <b>nada é cobrado dentro do
+                app</b>. Perto do vencimento a gente te avisa pelo WhatsApp para renovar.
+              </p>
+            </div>
+            <a class="btn btn-whats" href="#" data-link="whatsapp" data-whats-texto="Olá! Quero saber mais sobre os planos do Victorino Finanças.">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.2 5 5 0 0 0 1.1 2.7 11.5 11.5 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3z" /></svg>
+              Falar no WhatsApp
+            </a>
+          </div>
+
+          <div class="tabela-rolar revelar">
+            <table class="comparar">
+              <caption>Compare os planos</caption>
+              <thead>
+                <tr><th scope="col">Recurso</th><th scope="col">Essencial</th><th scope="col">Completo</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Gastos, entradas, contas e cartões</th><td><svg class="ic ic-tabela" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5l10 -10"/></svg><span class="so-leitor">Sim</span></td><td><svg class="ic ic-tabela" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5l10 -10"/></svg><span class="so-leitor">Sim</span></td></tr>
+                <tr><th scope="row">Contas fixas, parcelas e calendário</th><td><svg class="ic ic-tabela" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5l10 -10"/></svg><span class="so-leitor">Sim</span></td><td><svg class="ic ic-tabela" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5l10 -10"/></svg><span class="so-leitor">Sim</span></td></tr>
+                <tr><th scope="row">Orçamento sugerido, metas e reserva</th><td><svg class="ic ic-tabela" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5l10 -10"/></svg><span class="so-leitor">Sim</span></td><td><svg class="ic ic-tabela" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5l10 -10"/></svg><span class="so-leitor">Sim</span></td></tr>
+                <tr><th scope="row">Relatórios e comparação de meses</th><td><svg class="ic ic-tabela" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5l10 -10"/></svg><span class="so-leitor">Sim</span></td><td><svg class="ic ic-tabela" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5l10 -10"/></svg><span class="so-leitor">Sim</span></td></tr>
+                <tr><th scope="row">Família (pessoas incluídas)</th><td>2</td><td>2</td></tr>
+                <tr><th scope="row">Avisos no celular</th><td><svg class="ic ic-tabela" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5l10 -10"/></svg><span class="so-leitor">Sim</span></td><td><svg class="ic ic-tabela" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5l10 -10"/></svg><span class="so-leitor">Sim</span></td></tr>
+                <tr><th scope="row">Open Finance e importar extrato</th><td><svg class="ic ic-tabela" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5l10 -10"/></svg><span class="so-leitor">Sim</span></td><td><svg class="ic ic-tabela" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5l10 -10"/></svg><span class="so-leitor">Sim</span></td></tr>
+                <tr><th scope="row">Perguntas para a IA</th><td>5 por dia</td><td>50 por dia</td></tr>
+                <tr><th scope="row">Estrategista (planos sob medida)</th><td><span aria-hidden="true">—</span><span class="so-leitor">Não</span></td><td>10 por mês</td></tr>
+                <tr><th scope="row">Relatório do mês com ações</th><td><span aria-hidden="true">—</span><span class="so-leitor">Não</span></td><td><svg class="ic ic-tabela" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5l10 -10"/></svg><span class="so-leitor">Sim</span></td></tr>
+                <tr><th scope="row">Alertas inteligentes</th><td><span aria-hidden="true">—</span><span class="so-leitor">Não</span></td><td><svg class="ic ic-tabela" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5l10 -10"/></svg><span class="so-leitor">Sim</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================ SEGURANÇA -->
+      <section class="secao" id="seguranca">
+        <div class="container seguranca-grade">
+          <header class="revelar">
+            <span class="rotulo">Segurança</span>
+            <h2>Seus números são só seus</h2>
+            <p>Finanças são assunto sério. O app foi construído para que nenhuma conta enxergue os dados de outra.</p>
+          </header>
+          <div class="seg-itens revelar">
+            <div class="seg"><b>Cada conta separada</b><span>O banco de dados só entrega para cada pessoa o que é da conta dela.</span></div>
+            <div class="seg"><b>Conexão protegida</b><span>Tudo trafega criptografado (HTTPS), do celular até o servidor.</span></div>
+            <div class="seg"><b>Digital e Face ID</b><span>Trave o app com a biometria do seu celular.</span></div>
+            <div class="seg"><b>Você manda nos seus dados</b><span>Pode excluir a sua conta e tudo dela quando quiser, pelo próprio app.</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================ DÚVIDAS -->
+      <section class="secao secao-escura" id="duvidas">
+        <div class="container duvidas">
+          <header class="secao-topo revelar">
+            <span class="rotulo">Dúvidas</span>
+            <h2>Perguntas frequentes</h2>
+          </header>
+          <div class="faq revelar">
+            <details>
+              <summary>Preciso cadastrar cartão de crédito para testar?</summary>
+              <p>Não. Você cria a conta e usa tudo liberado por 7 dias, sem cadastrar cartão. No fim do teste você decide se quer continuar.</p>
+            </details>
+            <details>
+              <summary>O que acontece quando os 7 dias acabam?</summary>
+              <p>
+                O acesso fica pausado, mas <b>os seus dados continuam guardados</b>. Assim que você renova o plano anual, tudo volta exatamente como estava. Dentro do app tem o
+                botão “Falar com o suporte” para a gente te ajudar.
+              </p>
+            </details>
+            <details>
+              <summary>Como eu pago? É cobrado dentro do app?</summary>
+              <p>Nada é cobrado dentro do app. O plano é anual e o pagamento é feito direto com a nossa equipe, por Pix, cartão ou boleto. A gente te chama no WhatsApp.</p>
+            </details>
+            <details>
+              <summary>Posso usar no computador?</summary>
+              <p>Sim. Além do app para iPhone e Android, você entra pelo navegador do computador com o mesmo e-mail e senha, e vê os mesmos dados.</p>
+            </details>
+            <details>
+              <summary>Quantas pessoas podem usar a mesma conta?</summary>
+              <p>Todos os planos já incluem 2 pessoas, cada uma com o seu login. Se a família (ou a empresa) precisar de mais gente, fale com a gente.</p>
+            </details>
+            <details>
+              <summary>Serve para a minha empresa ou MEI?</summary>
+              <p>Sim. No primeiro acesso você escolhe pessoa física ou empresa, e o app já monta as categorias certas (fornecedor, maquininha, impostos...).</p>
+            </details>
+            <details>
+              <summary>Funciona com o meu banco?</summary>
+              <p>Você pode lançar tudo à mão em qualquer banco, importar o extrato ou conectar pelo Open Finance os bancos participantes, para o saldo e os lançamentos chegarem sozinhos.</p>
+            </details>
+            <details>
+              <summary>Posso trocar de plano?</summary>
+              <p>Pode. A troca vale a partir da próxima renovação do plano anual, assim você não perde o que já pagou.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================ CHAMADA FINAL -->
+      <section class="final" id="baixar">
+        <div class="brilho brilho-3" aria-hidden="true"></div>
+        <div class="container final-caixa revelar">
+          <img src="img/icone.png" alt="" width="72" height="72" class="final-icone" />
+          <h2>Comece hoje. Os primeiros 7 dias são por nossa conta.</h2>
+          <p>Baixe o Victorino Finanças, lance o primeiro gasto em dois toques e veja quanto ainda pode gastar por dia.</p>
+          <div class="lojas lojas-centro" data-lojas>
+            <a class="loja" href="#" data-link="appStore" aria-label="Baixar na App Store">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.62c-.02-2.36 1.93-3.5 2.02-3.55-1.1-1.61-2.81-1.83-3.42-1.86-1.45-.15-2.84.86-3.57.86-.74 0-1.88-.84-3.09-.82-1.59.02-3.06.93-3.88 2.35-1.66 2.87-.42 7.12 1.19 9.45.79 1.14 1.73 2.42 2.96 2.38 1.19-.05 1.64-.77 3.08-.77 1.43 0 1.84.77 3.09.74 1.28-.02 2.09-1.16 2.87-2.31.9-1.32 1.27-2.6 1.29-2.67-.03-.01-2.48-.95-2.54-3.8zM14.02 5.65c.65-.8 1.1-1.9.98-3-.95.04-2.1.64-2.78 1.43-.61.7-1.14 1.83-1 2.91 1.06.08 2.14-.54 2.8-1.34z" /></svg>
+              <span><small>Baixar na</small>App Store</span>
+            </a>
+            <a class="loja" href="#" data-link="googlePlay" aria-label="Disponível no Google Play">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.3c-.2.2-.3.6-.3 1v17.4c0 .4.1.8.3 1l9.7-9.7L3.6 2.3zm10.8 10.8 2.6 2.6-11.4 6.5 8.8-9.1zm0-2.2L5.6 1.8 17 8.3l-2.6 2.6zm3.6-2 3.1 1.8c.9.5.9 1.4 0 1.9L18 14.4l-2.8-2.8L18 8.9z" /></svg>
+              <span><small>Disponível no</small>Google Play</span>
+            </a>
+          </div>
+          <p class="final-nota">Prefere o computador? <a href="#" data-link="webApp">Usar pelo navegador</a></p>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================================================================ RODAPÉ -->
+    <footer class="rodape">
+      <div class="container rodape-grade">
+        <div>
+          <a class="marca" href="#inicio">
+            <img src="img/icone.png" alt="" width="32" height="32" />
+            <span>Victorino <b>Finanças</b></span>
+          </a>
+          <p class="rodape-texto">Finanças pessoais e da família, sem planilha.</p>
+        </div>
+        <nav aria-label="Links do rodapé">
+          <a href="#funcionalidades">Funcionalidades</a>
+          <a href="#planos">Planos</a>
+          <a href="#duvidas">Dúvidas</a>
+          <a href="#" data-link="privacidade">Política de privacidade</a>
+          <a href="#" data-link="termos">Termos de uso</a>
+          <a href="#" data-link="excluirConta">Como excluir a conta</a>
+        </nav>
+      </div>
+      <p class="container rodape-copia">© <span id="ano">2026</span> Victorino Finanças. Todos os direitos reservados.</p>
+    </footer>
+
+    <div class="aviso-toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="js/site.js" defer></script>
+  </body>
+</html>

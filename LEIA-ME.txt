@@ -1,0 +1,29 @@
+VICTORINO FINANÇAS · SITE DE VENDAS
+====================================
+
+É um site estático (HTML, CSS e JavaScript puros). Não precisa instalar nada:
+suba a pasta inteira para qualquer hospedagem (Netlify, Vercel, Hostinger, cPanel...).
+O arquivo de entrada é o index.html.
+
+Pastas
+  index.html      a página
+  css/estilo.css  o visual (cores e fontes iguais às do app)
+  js/site.js      os links, os preços e as animações
+  img/            fotos reais do app (modo demonstração) e o ícone
+
+O QUE VOCÊ PRECISA PREENCHER (no começo do arquivo js/site.js, bloco CONFIG)
+  appStore     link do app na App Store
+  googlePlay   link do app no Google Play
+  whatsapp     número do WhatsApp de atendimento, só números com 55 + DDD
+               (ex: 5527999998888)
+  precos       valor do plano anual Essencial e Completo (hoje 319 e 399,
+               os mesmos de Ajustes no painel). O "por mês" é calculado sozinho.
+
+Enquanto um link estiver vazio, o botão mostra "em breve" em vez de quebrar.
+Os links de Privacidade, Termos e "Usar pelo navegador" já apontam para
+victorinofinance.netlify.app (troque se o app mudar de endereço).
+
+Imagem de compartilhamento (WhatsApp, redes): img/compartilhar.jpg.
+Depois de publicar, troque em index.html  og:image  "img/compartilhar.jpg"
+pelo endereço completo (ex: https://seusite.com.br/img/compartilhar.jpg),
+porque o WhatsApp só lê imagem com endereço completo.
