@@ -146,6 +146,8 @@
               <p>Toque na categoria, digite o valor no teclado grande e pronto. Ou então <strong>fale</strong>: diga “gastei 35,90 no ifood ontem” e o app entende o valor, a categoria e a data. Nada de formulário comprido.</p>
               <ul class="lista-ok">
                 <li><b>Lançar por voz</b>: “comprei 20 reais no mercado”, “recebi 500 do freela”</li>
+                <li>Conta fixa falando: “paguei a conta fixa da internet”</li>
+                <li>Gasto diferente? Em Outros, escreva o que foi e o valor</li>
                 <li>Categorias prontas (mercado, alimentação, saúde, lazer...) e as suas</li>
                 <li>Gasto no cartão, parcelado, a pagar ou já pago</li>
                 <li>Entradas: salário, freela, Pix, vendas</li>
@@ -192,11 +194,11 @@
             <div class="recurso-texto">
               <span class="recurso-num">05</span>
               <h3>Todas as contas e bancos num lugar só</h3>
-              <p>Carteira, conta corrente, poupança: veja o saldo de cada uma e o total. Transfira entre elas, importe o extrato do banco ou conecte o banco pelo Open Finance.</p>
+              <p>Carteira, conta corrente, poupança: veja o saldo de cada uma e o total. Transfira entre elas e importe o extrato do banco (arquivo OFX), sem digitar e sem duplicar.</p>
               <ul class="lista-ok">
                 <li>Saldo somado de todas as contas</li>
                 <li>Transferências entre contas</li>
-                <li>Importar extrato e conectar o banco (Open Finance)</li>
+                <li>Importar o extrato do banco (arquivo OFX)</li>
               </ul>
             </div>
             <figure class="celular"><img src="img/tela-contas.webp" alt="Minhas contas com saldo total, carteira, banco e poupança" width="390" height="844" loading="lazy" /></figure>
@@ -354,7 +356,7 @@
                 <li class="sim">App completo: contas, cartões, contas fixas, orçamento e metas</li>
                 <li class="sim">Família: 2 pessoas, cada uma no seu login</li>
                 <li class="sim">Avisos no celular (vencimentos e lançamentos da família)</li>
-                <li class="sim">Conectar o banco (Open Finance) e importar extrato</li>
+                <li class="sim">Importar o extrato do banco</li>
                 <li class="sim">Assistente do app ilimitado (dúvidas e seus números)</li>
                 <li class="sim">IA: 5 perguntas por dia</li>
                 <li class="nao">Estrategista: planos e análises sob medida</li>
@@ -410,7 +412,7 @@
                 <tr><th scope="row">Relatórios e comparação de meses</th><td><svg class="ic ic-tabela" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5l10 -10"/></svg><span class="so-leitor">Sim</span></td><td><svg class="ic ic-tabela" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5l10 -10"/></svg><span class="so-leitor">Sim</span></td></tr>
                 <tr><th scope="row">Família (pessoas incluídas)</th><td>2</td><td>2</td></tr>
                 <tr><th scope="row">Avisos no celular</th><td><svg class="ic ic-tabela" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5l10 -10"/></svg><span class="so-leitor">Sim</span></td><td><svg class="ic ic-tabela" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5l10 -10"/></svg><span class="so-leitor">Sim</span></td></tr>
-                <tr><th scope="row">Open Finance e importar extrato</th><td><svg class="ic ic-tabela" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5l10 -10"/></svg><span class="so-leitor">Sim</span></td><td><svg class="ic ic-tabela" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5l10 -10"/></svg><span class="so-leitor">Sim</span></td></tr>
+                <tr><th scope="row">Importar o extrato do banco</th><td><svg class="ic ic-tabela" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5l10 -10"/></svg><span class="so-leitor">Sim</span></td><td><svg class="ic ic-tabela" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5l10 -10"/></svg><span class="so-leitor">Sim</span></td></tr>
                 <tr><th scope="row">Perguntas para a IA</th><td>5 por dia</td><td>50 por dia</td></tr>
                 <tr><th scope="row">Estrategista (planos sob medida)</th><td><span aria-hidden="true">—</span><span class="so-leitor">Não</span></td><td>10 por mês</td></tr>
                 <tr><th scope="row">Relatório do mês com ações</th><td><span aria-hidden="true">—</span><span class="so-leitor">Não</span></td><td><svg class="ic ic-tabela" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5l10 -10"/></svg><span class="so-leitor">Sim</span></td></tr>
@@ -482,7 +484,7 @@
             </details>
             <details>
               <summary>Funciona com o meu banco?</summary>
-              <p>Você pode lançar tudo à mão em qualquer banco, importar o extrato ou conectar pelo Open Finance os bancos participantes, para o saldo e os lançamentos chegarem sozinhos.</p>
+              <p>Sim, com qualquer banco: você lança à mão (tocando, falando ou escrevendo) ou importa o extrato em arquivo OFX, que o app ou o site do banco gera. O app não se conecta ao seu banco e nunca pede a senha dele.</p>
             </details>
             <details>
               <summary>Posso trocar de plano?</summary>
