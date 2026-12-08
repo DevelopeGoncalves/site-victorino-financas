@@ -1124,6 +1124,21 @@ h2 {
   color: var(--apagado);
   font-size: 14px;
 }
+.rodape-contato {
+  margin-top: 16px;
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--apagado);
+}
+.rodape-contato a,
+.rodape-copia a {
+  color: var(--suave);
+}
+.rodape-contato a:hover,
+.rodape-copia a:hover {
+  text-decoration: underline;
+}
 .rodape nav {
   display: flex;
   flex-wrap: wrap;
