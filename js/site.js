@@ -7,7 +7,7 @@
 const CONFIG = {
   links: {
     appStore: '', //   ex: 'https://apps.apple.com/br/app/...'
-    googlePlay: '', // ex: 'https://play.google.com/store/apps/details?id=...'
+    googlePlay: 'https://play.google.com/store/apps/details?id=br.com.victorinoeng.financas&hl=pt_BR',
     webApp: 'https://victorinofinance.netlify.app/financa',
     whatsapp: '5527992692229', // só números, com DDI e DDD
     privacidade: 'https://victorinofinance.netlify.app/privacidade',
