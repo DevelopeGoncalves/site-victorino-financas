@@ -1,0 +1,23 @@
+# Victorino Finanças
+
+> App brasileiro de controle financeiro pessoal e da família, da Victorino Eng. Teste grátis por 7 dias, sem cartão.
+
+## O que o app faz
+- Lançar um gasto em 2 toques
+- Lançar gasto por comando de voz
+- Mostrar quanto você pode gastar por dia
+- Calendário de contas fixas
+- Controle financeiro pessoal sem planilha
+
+## Preço e teste
+- 7 dias grátis, sem cartão
+- Disponível na Google Play: https://play.google.com/store/apps/details?id=br.com.victorinoeng.financas&hl=pt_BR
+- Versão para iOS ainda não publicada
+
+## Páginas principais
+- [Início](https://victorinofinancas.com.br/): apresentação do app
+- [Calculadora de Juros Compostos](https://victorinofinancas.com.br/calculadora-juros-compostos): simulador gratuito com aportes mensais, gráfico e tabela ano a ano. Exemplo: R$ 300/mês a 10% ao ano por 10 anos = R$ 60.437,28 (simulação, sem garantia de rendimento).
+
+## Em breve
+- Calculadora de salário líquido
+- Quanto guardar para juntar R$ 100 mil
