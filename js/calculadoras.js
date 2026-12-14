@@ -147,6 +147,32 @@
     };
   };
 
+  // ---- salário líquido. TABELAS 2026: confira na Receita Federal / Previdência e atualize aqui quando mudarem ----
+  var TAB = {
+    inss: [[1621.00, 0.075], [2902.84, 0.09], [4354.27, 0.12], [8475.55, 0.14]],
+    irrf: [[2428.80, 0, 0], [2826.65, 0.075, 182.16], [3751.05, 0.15, 394.16], [4664.68, 0.225, 675.49], [Infinity, 0.275, 908.73]],
+    dependente: 189.59, simplificado: 564.80, isencaoAte: 5000, redutorAte: 7350, redutorA: 978.62, redutorB: 0.133145
+  };
+  CALC['salario-liquido'] = function () {
+    var b = n('bruto'), dep = n('dependentes'), out = n('outros');
+    if (isNaN(dep)) dep = 0;
+    if (isNaN(out)) out = 0;
+    if (bad(b) || b <= 0 || dep < 0 || out < 0) return null;
+    var inss = 0, ant = 0, k;
+    for (k = 0; k < TAB.inss.length; k++) { if (b > ant) inss += (Math.min(b, TAB.inss[k][0]) - ant) * TAB.inss[k][1]; ant = TAB.inss[k][0]; }
+    var ded = Math.max(inss + Math.round(dep) * TAB.dependente, TAB.simplificado);
+    var base = Math.max(b - ded, 0), irrf = 0;
+    for (k = 0; k < TAB.irrf.length; k++) { if (base <= TAB.irrf[k][0]) { irrf = Math.max(base * TAB.irrf[k][1] - TAB.irrf[k][2], 0); break; } }
+    if (b <= TAB.isencaoAte) irrf = 0;
+    else if (b <= TAB.redutorAte) irrf = Math.max(irrf - (TAB.redutorA - TAB.redutorB * b), 0);
+    var liq = b - inss - irrf - out;
+    return {
+      big: ['Salário líquido estimado', brl.format(liq)],
+      items: [['Salário bruto', brl.format(b)], ['INSS', '− ' + brl.format(inss)], ['Imposto de Renda (IRRF)', '− ' + brl.format(irrf)], ['Outros descontos', '− ' + brl.format(out)], ['Descontos sobre o bruto', pct((b - liq) / b * 100)]],
+      share: 'Com salário bruto de ' + brl.format(b) + ', o líquido estimado é de ' + brl.format(liq) + ' (INSS ' + brl.format(inss) + ' e IRRF ' + brl.format(irrf) + '). Estimativa.'
+    };
+  };
+
   // ---------------------------------------------------------------- tela
   var chave = document.body.getAttribute('data-calc');
   if (!chave || !CALC[chave]) return;

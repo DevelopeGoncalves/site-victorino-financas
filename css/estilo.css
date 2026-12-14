@@ -1566,3 +1566,22 @@ h2 {
 .fab-calc:hover { text-decoration: none; transform: translateY(-2px); }
 .fab-calc svg { width: 22px; height: 22px; flex: none; }
 @media (max-width: 480px) { .fab-calc span { display: none; } .fab-calc { padding: 14px; } }
+
+/* selo App Store desabilitado (em breve) */
+.loja-breve {
+  background: transparent;
+  color: var(--apagado);
+  border: 1px dashed var(--borda2);
+  cursor: not-allowed;
+  user-select: none;
+  opacity: 0.8;
+}
+.loja-breve:hover { transform: none; box-shadow: none; }
+.loja-breve small { color: var(--apagado); font-size: 12px; }
+.nota-appstore { margin: 10px 0 0; font-size: 0.85rem; color: var(--suave); max-width: 46ch; }
+.lojas-centro + .nota-appstore { margin-left: auto; margin-right: auto; text-align: center; }
+/* depoimentos */
+.depo-grade { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin-top: 24px; }
+.depo { margin: 0; background: var(--cartao); border: 1px solid var(--borda2); border-radius: var(--raio2); padding: 22px; }
+.depo blockquote { margin: 0 0 14px; font-size: 1.02rem; }
+.depo figcaption { color: var(--suave); font-size: 0.88rem; }
