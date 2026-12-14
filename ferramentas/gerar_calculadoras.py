@@ -366,7 +366,7 @@ def head(title, desc, path, extra_ld, ogimg=True):
 <title>{title}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{url}">
-<meta name="theme-color" content="#050506">
+<meta name="theme-color" content="#f5f8ee">
 <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <meta property="og:type" content="website">

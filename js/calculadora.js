@@ -19,9 +19,9 @@ function countTo(el,to){cancelAnimationFrame(raf);var from=cur,t0=null;
 function chart(r){
   var W=600,H=220,pad=24,max=Math.max.apply(null,r.rows.map(function(x){return x.saldo}))||1,n=r.rows.length,bw=(W-pad*2)/n,g='';
   r.rows.forEach(function(x,k){var h1=(H-40)*x.inv/max,h2=(H-40)*x.juros/max,xx=pad+k*bw+bw*.12,w=bw*.76;
-    g+='<rect x="'+xx+'" y="'+(H-20-h1)+'" width="'+w+'" height="'+h1+'" fill="#5d7230"/><rect x="'+xx+'" y="'+(H-20-h1-h2)+'" width="'+w+'" height="'+h2+'" fill="#c8f25a"/>';
-    if(n<=15||k%Math.ceil(n/12)===0)g+='<text x="'+(xx+w/2)+'" y="'+(H-5)+'" fill="#a7b0b8" font-size="11" text-anchor="middle">'+x.ano+'</text>'});
-  $('grafico').innerHTML='<svg class="chart" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Gráfico de barras da evolução do saldo ano a ano: parte guardada e parte de juros">'+g+'</svg><p class="aviso"><span style="color:#5d7230">■</span> Guardado do bolso &nbsp; <span style="color:#c8f25a">■</span> Juros</p>';
+    g+='<rect x="'+xx+'" y="'+(H-20-h1)+'" width="'+w+'" height="'+h1+'" fill="#9bb05c"/><rect x="'+xx+'" y="'+(H-20-h1-h2)+'" width="'+w+'" height="'+h2+'" fill="#5f9a00"/>';
+    if(n<=15||k%Math.ceil(n/12)===0)g+='<text x="'+(xx+w/2)+'" y="'+(H-5)+'" fill="#566069" font-size="11" text-anchor="middle">'+x.ano+'</text>'});
+  $('grafico').innerHTML='<svg class="chart" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Gráfico de barras da evolução do saldo ano a ano: parte guardada e parte de juros">'+g+'</svg><p class="aviso"><span style="color:#9bb05c">■</span> Guardado do bolso &nbsp; <span style="color:#5f9a00">■</span> Juros</p>';
 }
 var last;
 function render(){

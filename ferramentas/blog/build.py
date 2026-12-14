@@ -120,7 +120,7 @@ def cabeca(title, desc, caminho, ld, noindex=False, tipo='website'):
 <meta name="description" content="{esc(desc)}">
 {robots}<link rel="canonical" href="{url}">
 <link rel="alternate" type="application/rss+xml" title="Blog Victorino Finanças" href="{SITE}/blog/feed.xml">
-<meta name="theme-color" content="#050506">
+<meta name="theme-color" content="#f5f8ee">
 <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <meta property="og:type" content="{tipo}">
