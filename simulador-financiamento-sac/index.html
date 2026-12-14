@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulador de Financiamento SAC | Victorino Finanças</title>
+<meta name="description" content="Simule o financiamento pelo SAC: primeira parcela, última parcela, total de juros e tabela mês a mês. Simulador grátis e sem cadastro.">
+<link rel="canonical" href="https://victorinofinancas.com.br/simulador-financiamento-sac">
+<meta name="theme-color" content="#050506">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Victorino Finanças">
+<meta property="og:title" content="Simulador de Financiamento SAC | Victorino Finanças">
+<meta property="og:description" content="Simule o financiamento pelo SAC: primeira parcela, última parcela, total de juros e tabela mês a mês. Simulador grátis e sem cadastro.">
+<meta property="og:url" content="https://victorinofinancas.com.br/simulador-financiamento-sac">
+<meta property="og:image" content="https://victorinofinancas.com.br/img/compartilhar.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Simulador de Financiamento SAC | Victorino Finanças">
+<meta name="twitter:description" content="Simule o financiamento pelo SAC: primeira parcela, última parcela, total de juros e tabela mês a mês. Simulador grátis e sem cadastro.">
+<meta name="twitter:image" content="https://victorinofinancas.com.br/img/compartilhar.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/calculadora.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "name": "Simulador de Financiamento SAC",
+   "url": "https://victorinofinancas.com.br/simulador-financiamento-sac",
+   "applicationCategory": "FinanceApplication",
+   "operatingSystem": "Qualquer navegador",
+   "inLanguage": "pt-BR",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "BRL"
+   },
+   "description": "Simule o financiamento pelo SAC: primeira parcela, última parcela, total de juros e tabela mês a mês. Simulador grátis e sem cadastro.",
+   "publisher": {
+    "@id": "https://victorinofinancas.com.br/#org"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "O que é o sistema SAC?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "É o Sistema de Amortização Constante: a amortização é a mesma todo mês, os juros diminuem com o saldo devedor e, por isso, as parcelas começam mais altas e vão caindo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Como calcular a parcela do SAC?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Divida o valor financiado pelo número de parcelas para achar a amortização e some os juros do mês (saldo devedor × taxa mensal). A parcela diminui a cada mês."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "SAC ou Price: qual paga menos juros?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "O SAC costuma pagar menos juros no total, porque amortiza o saldo mais rápido. Em compensação, as primeiras parcelas são mais altas do que as da Price."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quanto fica a primeira parcela de R$ 50.000 em 48 meses a 1,2% ao mês?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Fica em cerca de R$ 1.641,67, caindo até R$ 1.054,17 na última parcela, em uma simulação sem seguros e tarifas."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://victorinofinancas.com.br/#org",
+   "name": "Victorino Finanças",
+   "legalName": "Victorino Eng",
+   "url": "https://victorinofinancas.com.br/",
+   "logo": "https://victorinofinancas.com.br/img/icone.png"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Início",
+     "item": "https://victorinofinancas.com.br/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Calculadoras",
+     "item": "https://victorinofinancas.com.br/calculadoras/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Simulador de Financiamento SAC",
+     "item": "https://victorinofinancas.com.br/simulador-financiamento-sac"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body data-calc="sac">
+<header class="top"><div class="w">
+<a class="brand" href="/"><img src="/img/icone.png" width="32" height="32" alt="Logo do app Victorino Finanças"><span>Victorino Finanças</span></a>
+<nav class="topnav" aria-label="Principal"><a href="/calculadoras/">Calculadoras</a><a class="btn sec" href="https://play.google.com/store/apps/details?id=br.com.victorinoeng.financas&hl=pt_BR" rel="noopener" data-rastrear="calc-sac-googleplay">Baixar na Google Play</a></nav>
+</div></header>
+<main class="w">
+<nav class="bc" aria-label="Você está em"><a href="/">Início</a> › <a href="/calculadoras/">Calculadoras</a> › Simulador de Financiamento SAC</nav>
+<h1>Simulador de Financiamento pelo SAC</h1>
+<p class="lead">Veja a primeira e a última parcela, o total de juros e a tabela completa do financiamento pelo Sistema de Amortização Constante.</p>
+<section class="card" aria-labelledby="h-sim"><h2 id="h-sim" class="sr">Calculadora</h2>
+<form id="form" novalidate>
+<div class="grid">
+<div><label for="valor">Valor financiado (R$)</label><input id="valor" type="number" inputmode="decimal" min="0" step="any" value="50000"></div>
+<div><label for="taxa">Taxa de juros mensal (%)</label><input id="taxa" type="number" inputmode="decimal" min="0" step="any" value="1.2"></div>
+<div><label for="prazo">Prazo (meses)</label><input id="prazo" type="number" inputmode="numeric" min="0" step="1" value="48"></div>
+</div>
+<div class="row"><button class="btn" type="button" id="calcular" data-rastrear="calc-sac-calcular">Calcular</button><button class="btn sec" type="button" id="compartilhar" data-rastrear="calc-sac-compartilhar">Compartilhar no WhatsApp</button></div>
+</form>
+</section>
+<section class="card" aria-live="polite" aria-labelledby="h-res"><h2 id="h-res" style="margin-top:0">Resultado</h2><div id="res"></div>
+<p class="aviso">Simulação para fins educativos, sem garantia de resultado nem recomendação financeira.</p></section>
+<section class="card cta">
+<h2 style="margin-top:0">Controle seu dinheiro todo dia</h2>
+<p>No Victorino Finanças você lança um gasto em 2 toques e vê quanto pode gastar hoje, sem planilha. Teste 7 dias grátis, sem cartão.</p>
+<a class="btn" href="https://play.google.com/store/apps/details?id=br.com.victorinoeng.financas&hl=pt_BR" rel="noopener" data-rastrear="calc-sac-googleplay">Baixar na Google Play</a>
+</section>
+<article>
+<h2>O que é o SAC?</h2>
+<p>No Sistema de Amortização Constante (SAC), <strong>a amortização do saldo devedor é igual todos os meses</strong>. Como os juros incidem sobre um saldo que diminui, a parcela é maior no início e vai caindo ao longo do contrato.</p><p>É o sistema usado em muitos financiamentos imobiliários. Costuma ter menos juros no total do que a Tabela Price, mas exige uma parcela inicial mais alta.</p>
+<h2>Como é calculado</h2>
+<ul><li><strong>Amortização mensal</strong> = valor financiado ÷ número de parcelas.</li><li><strong>Juros do mês</strong> = saldo devedor × taxa mensal.</li><li><strong>Parcela</strong> = amortização + juros do mês.</li></ul><p>O total de juros do contrato é i × PV × (n + 1) ÷ 2.</p>
+<h2>Exemplo prático</h2>
+<p>Financiando <strong>R$ 50.000,00</strong> em <strong>48 meses</strong> a <strong>1,2% ao mês</strong>, a amortização é de R$ 1.041,67 por mês. A primeira parcela é de <strong>R$ 1.641,67</strong> e a última, de <strong>R$ 1.054,17</strong>. O total de juros é de R$ 14.700,00 e o total pago, R$ 64.700,00.</p><p>Na <a href="/simulador-financiamento-tabela-price">Tabela Price</a>, com os mesmos dados, os juros somam R$ 16.066,12.</p>
+<h2>Como usar o simulador</h2>
+<ol><li>Informe o <strong>valor financiado</strong>.</li><li>Digite a <strong>taxa mensal</strong> do contrato.</li><li>Defina o <strong>prazo em meses</strong>.</li><li>Confira a primeira e a última parcela e abra a tabela completa.</li></ol>
+<h2>O que não está no cálculo</h2>
+<p>Seguros, tarifas, IOF e correções (como TR ou IPCA em contratos imobiliários) não entram na simulação. Peça o Custo Efetivo Total (CET) para comparar propostas.</p>
+</article>
+<section aria-labelledby="h-faq"><h2 id="h-faq">Perguntas frequentes</h2>
+<details><summary>O que é o sistema SAC?</summary><p>É o Sistema de Amortização Constante: a amortização é a mesma todo mês, os juros diminuem com o saldo devedor e, por isso, as parcelas começam mais altas e vão caindo.</p></details>
+<details><summary>Como calcular a parcela do SAC?</summary><p>Divida o valor financiado pelo número de parcelas para achar a amortização e some os juros do mês (saldo devedor × taxa mensal). A parcela diminui a cada mês.</p></details>
+<details><summary>SAC ou Price: qual paga menos juros?</summary><p>O SAC costuma pagar menos juros no total, porque amortiza o saldo mais rápido. Em compensação, as primeiras parcelas são mais altas do que as da Price.</p></details>
+<details><summary>Quanto fica a primeira parcela de R$ 50.000 em 48 meses a 1,2% ao mês?</summary><p>Fica em cerca de R$ 1.641,67, caindo até R$ 1.054,17 na última parcela, em uma simulação sem seguros e tarifas.</p></details>
+</section>
+<section class="card cta">
+<h2 style="margin-top:0">Saiba quanto sobra no seu mês</h2>
+<p>O Victorino Finanças é um app de controle financeiro pessoal: lance gastos em 2 toques ou por comando de voz, veja quanto pode gastar por dia e acompanhe suas contas fixas no calendário. 7 dias grátis, sem cartão.</p>
+<a class="btn" href="https://play.google.com/store/apps/details?id=br.com.victorinoeng.financas&hl=pt_BR" rel="noopener" data-rastrear="calc-sac-googleplay">Baixar na Google Play</a>
+</section>
+<section><h2>Veja também</h2><ul><li><a href="/simulador-financiamento-tabela-price/">Simulador de Financiamento Tabela Price</a></li><li><a href="/conversor-juros-anual-mensal/">Conversor de Juros Anual em Mensal</a></li><li><a href="/calculadora-quanto-guardar-por-mes/">Quanto Guardar por Mês</a></li></ul><p><a href="/calculadoras/">Ver todas as calculadoras</a></p></section></main>
+<footer><div class="w">© Victorino Finanças · Victorino Eng. Conteúdo educativo, não é recomendação de investimento. As simulações não garantem resultado.</div></footer>
+<script src="/js/calculadoras.js" defer></script>
+<script src="/js/rastreio.js" defer></script>
+</body>
+</html>

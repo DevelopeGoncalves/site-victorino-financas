@@ -16,8 +16,16 @@
 
 ## Páginas principais
 - [Início](https://victorinofinancas.com.br/): apresentação do app
-- [Calculadora de Juros Compostos](https://victorinofinancas.com.br/calculadora-juros-compostos): simulador gratuito com aportes mensais, gráfico e tabela ano a ano. Exemplo: R$ 300/mês a 10% ao ano por 10 anos = R$ 60.437,28 (simulação, sem garantia de rendimento).
+- [Calculadoras financeiras](https://victorinofinancas.com.br/calculadoras/): todas as calculadoras gratuitas, sem cadastro
+- [Calculadora de Juros Compostos](https://victorinofinancas.com.br/calculadora-juros-compostos): Simule aportes mensais e veja o dinheiro crescer ano a ano.
+- [Calculadora de Juros Simples](https://victorinofinancas.com.br/calculadora-juros-simples): Calcule juros e montante sobre o capital inicial, sem juros sobre juros.
+- [Conversor de Juros Anual em Mensal](https://victorinofinancas.com.br/conversor-juros-anual-mensal): Converta taxa anual em mensal (e o contrário) pela taxa equivalente.
+- [Quanto Guardar por Mês](https://victorinofinancas.com.br/calculadora-quanto-guardar-por-mes): Descubra quanto guardar por mês para juntar o valor que você quer.
+- [Simulador de Financiamento Tabela Price](https://victorinofinancas.com.br/simulador-financiamento-tabela-price): Parcela fixa, total de juros e tabela mês a mês.
+- [Simulador de Financiamento SAC](https://victorinofinancas.com.br/simulador-financiamento-sac): Parcelas que diminuem, com amortização fixa e tabela completa.
+- [Calculadora de Porcentagem](https://victorinofinancas.com.br/calculadora-de-porcentagem): Porcentagem de um valor, aumento, desconto e variação percentual.
+- [Calculadora de Regra de Três](https://victorinofinancas.com.br/calculadora-regra-de-tres): Regra de três simples, direta e inversa, passo a passo.
+- [Álcool ou Gasolina?](https://victorinofinancas.com.br/calculadora-alcool-ou-gasolina): Veja qual combustível compensa pela regra dos 70%.
+- [Calculadora de Reserva de Emergência](https://victorinofinancas.com.br/calculadora-reserva-de-emergencia): Descubra quanto guardar para ficar protegido de imprevistos.
 
-## Em breve
-- Calculadora de salário líquido
-- Quanto guardar para juntar R$ 100 mil
+Todas as calculadoras são simulações educativas, sem garantia de rendimento.
