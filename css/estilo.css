@@ -1544,3 +1544,25 @@ h2 {
     margin-bottom: 6px;
   }
 }
+
+/* botão flutuante da calculadora */
+.fab-calc {
+  position: fixed;
+  right: 16px;
+  bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  z-index: 60;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  border-radius: 999px;
+  background: var(--limao);
+  color: var(--sobre-limao);
+  font-weight: 700;
+  font-size: 0.9rem;
+  box-shadow: 0 10px 30px -8px rgba(var(--limao-rgb), 0.55), 0 6px 20px rgba(0, 0, 0, 0.6);
+  text-decoration: none;
+}
+.fab-calc:hover { text-decoration: none; transform: translateY(-2px); }
+.fab-calc svg { width: 22px; height: 22px; flex: none; }
+@media (max-width: 480px) { .fab-calc span { display: none; } .fab-calc { padding: 14px; } }
