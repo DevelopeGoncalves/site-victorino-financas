@@ -55,3 +55,4 @@ footer{margin:40px 0;padding-top:20px;border-top:1px solid #1d2328;color:var(--m
 .cc b{font-family:'Space Grotesk',Inter,sans-serif;font-size:1.02rem;line-height:1.25}
 .cc small{color:var(--mut);font-size:.84rem;line-height:1.4}
 .ci{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:12px;background:rgba(200,242,90,.12);color:var(--lime)}
+#nl-badge-frame,#nl-hud-frame,iframe[id^=nl-]{display:none!important;visibility:hidden!important;pointer-events:none!important}
