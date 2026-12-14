@@ -4,7 +4,7 @@
    Conta (só números, sem cookie, sem nome, sem telefone, sem IP):
      · quantas pessoas entram no site, de onde vêm (Instagram, Google...);
      · até onde elas rolam (funcionalidades, planos, baixar...);
-     · quem clica em App Store, Google Play, WhatsApp e nos planos.
+     · quem clica em App Store, Google Play, WhatsApp, nos planos e na calculadora.
    Os números aparecem na aba "Site App Victorino Finanças" da Gestão, e o
    clique em baixar o app avisa o seu celular.
 
@@ -128,6 +128,13 @@
       'click',
       function (e) {
         try {
+          // qualquer elemento com data-rastrear="nome" conta como clique com esse nome (ex.: calculadora)
+          var r = e.target && e.target.closest ? e.target.closest('[data-rastrear]') : null;
+          if (r) {
+            var nomeR = String(r.getAttribute('data-rastrear')).toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 40);
+            if (nomeR) enviar('clique', nomeR);
+            return;
+          }
           var a = e.target && e.target.closest ? e.target.closest('a') : null;
           if (!a) return;
           var link = a.getAttribute('data-link');

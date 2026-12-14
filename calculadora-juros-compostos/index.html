@@ -122,7 +122,7 @@
 <body>
 <header class="top"><div class="w">
 <a class="brand" href="/"><img src="/img/icone.png" width="32" height="32" alt="Logo do app Victorino Finanças"><span>Victorino Finanças</span></a>
-<a class="btn sec" href="https://play.google.com/store/apps/details?id=br.com.victorinoeng.financas&hl=pt_BR" rel="noopener">Baixar na Google Play</a>
+<a class="btn sec" href="https://play.google.com/store/apps/details?id=br.com.victorinoeng.financas&hl=pt_BR" rel="noopener" data-rastrear="calculadora-googleplay">Baixar na Google Play</a>
 </div></header>
 <main class="w">
 <nav class="bc" aria-label="Você está em"><a href="/">Início</a> › Calculadora de Juros Compostos</nav>
@@ -139,7 +139,7 @@
 <div><label for="taxa">Taxa de juros anual (%)</label><input id="taxa" type="number" inputmode="decimal" min="0" step="any" value="10"></div>
 <div><label for="anos">Período (anos)</label><input id="anos" type="number" inputmode="numeric" min="1" max="60" step="1" value="10"></div>
 </div>
-<div class="row"><button class="btn" type="button" id="calcular">Calcular</button><button class="btn sec" type="button" id="compartilhar">Compartilhar resultado no WhatsApp</button></div>
+<div class="row"><button class="btn" type="button" id="calcular" data-rastrear="calculadora-calcular">Calcular</button><button class="btn sec" type="button" id="compartilhar" data-rastrear="calculadora-compartilhar">Compartilhar resultado no WhatsApp</button></div>
 </form>
 <p class="aviso">As taxas das referências são só exemplos editáveis e mudam com o tempo. Confira o rendimento real com a sua instituição.</p>
 </section>
@@ -159,7 +159,7 @@
 <section class="card cta" aria-labelledby="h-cta">
 <h2 id="h-cta" style="margin-top:0">Quer ver seu dinheiro assim todo dia?</h2>
 <p>No Victorino Finanças você lança um gasto em 2 toques e vê quanto pode gastar hoje, sem planilha. Teste 7 dias grátis, sem cartão.</p>
-<a class="btn" href="https://play.google.com/store/apps/details?id=br.com.victorinoeng.financas&hl=pt_BR" rel="noopener">Baixar na Google Play</a>
+<a class="btn" href="https://play.google.com/store/apps/details?id=br.com.victorinoeng.financas&hl=pt_BR" rel="noopener" data-rastrear="calculadora-googleplay">Baixar na Google Play</a>
 </section>
 
 <article>
@@ -220,7 +220,7 @@
 <section class="card cta">
 <h2 style="margin-top:0">Para guardar todo mês, primeiro saiba quanto sobra</h2>
 <p>O Victorino Finanças é um app de controle financeiro pessoal: lance gastos em 2 toques ou por comando de voz, veja quanto pode gastar por dia e acompanhe suas contas fixas no calendário. Teste 7 dias grátis, sem cartão.</p>
-<a class="btn" href="https://play.google.com/store/apps/details?id=br.com.victorinoeng.financas&hl=pt_BR" rel="noopener">Baixar na Google Play</a>
+<a class="btn" href="https://play.google.com/store/apps/details?id=br.com.victorinoeng.financas&hl=pt_BR" rel="noopener" data-rastrear="calculadora-googleplay">Baixar na Google Play</a>
 </section>
 
 <section><h2>Veja também</h2>
@@ -230,5 +230,6 @@
 </main>
 <footer><div class="w">© Victorino Finanças · Victorino Eng. Conteúdo educativo, não é recomendação de investimento.</div></footer>
 <script src="/js/calculadora.js" defer></script>
+<script src="/js/rastreio.js" defer></script>
 </body>
 </html>
