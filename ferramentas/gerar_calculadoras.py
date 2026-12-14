@@ -367,6 +367,7 @@ def head(title, desc, path, extra_ld, ogimg=True):
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{url}">
 <meta name="theme-color" content="#f5f8ee">
+<meta name="color-scheme" content="light">
 <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <meta property="og:type" content="website">
@@ -383,7 +384,7 @@ def head(title, desc, path, extra_ld, ogimg=True):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/calculadora.css">
+<link rel="stylesheet" href="/css/calculadora.css?v=20261214b">
 <script type="application/ld+json">
 {json.dumps(extra_ld, ensure_ascii=False, indent=1)}
 </script>
@@ -412,7 +413,7 @@ def cta(pfx, titulo, texto):
 def fim():
     return '''</main>
 <footer><div class="w">© Victorino Finanças · Victorino Eng. Conteúdo educativo, não é recomendação de investimento. As simulações não garantem resultado.</div></footer>
-<script src="/js/calculadoras.js" defer></script>
+<script src="/js/calculadoras.js?v=20261214b" defer></script>
 <script src="/js/rastreio.js" defer></script>
 <script src="/js/medicao.js" defer></script>
 </body>

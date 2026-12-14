@@ -121,6 +121,7 @@ def cabeca(title, desc, caminho, ld, noindex=False, tipo='website'):
 {robots}<link rel="canonical" href="{url}">
 <link rel="alternate" type="application/rss+xml" title="Blog Victorino Finanças" href="{SITE}/blog/feed.xml">
 <meta name="theme-color" content="#f5f8ee">
+<meta name="color-scheme" content="light">
 <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <meta property="og:type" content="{tipo}">
@@ -137,7 +138,7 @@ def cabeca(title, desc, caminho, ld, noindex=False, tipo='website'):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/calculadora.css">
+<link rel="stylesheet" href="/css/calculadora.css?v=20261214b">
 <script type="application/ld+json">
 {json.dumps(ld, ensure_ascii=False, indent=1)}
 </script>
