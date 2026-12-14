@@ -25,7 +25,7 @@ python3 ferramentas/blog/gerar.py --proxima            # cria rascunho + prévia
 python3 ferramentas/blog/publicar.py --listar          # o que está esperando aprovação
 python3 ferramentas/blog/publicar.py <slug>            # APROVA e publica
 ```
-(ou peça ao Claude: "aprova o artigo <slug>")
+
 
 ## Calendário editorial
 Seg a sex: educação financeira ou Método Valor Livre. Sábado: bastidor do app ou história real. Domingo: guia prático com calculadora.
