@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /blog/previa/
+Disallow: /ferramentas/
 
 User-agent: Googlebot
 Allow: /

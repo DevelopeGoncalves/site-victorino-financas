@@ -1,0 +1,52 @@
+# Blog diário do Victorino Finanças: prepara o artigo do dia como PULL REQUEST.
+# NADA vai ao ar sozinho: o artigo só é publicado quando uma pessoa revisa e faz o MERGE do PR.
+#
+# Configuração (uma vez):
+#   1. GitHub > Settings > Secrets and variables > Actions > New secret: ANTHROPIC_API_KEY
+#   2. GitHub > Settings > Actions > General > "Allow GitHub Actions to create and approve pull requests"
+name: Blog diário (rascunho em Pull Request)
+
+on:
+  schedule:
+    - cron: '0 11 * * *'   # 08:00 no horário de Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  rascunho:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Gerar o artigo da próxima pauta
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python3 ferramentas/blog/gerar.py --proxima --status publicado
+      - name: Abrir o Pull Request para revisão humana
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet && [ -z "$(git ls-files --others --exclude-standard)" ]; then
+            echo "Nenhum artigo novo hoje."; exit 0
+          fi
+          TITULO=$(python3 - <<'PY'
+          import json, glob, os
+          arq = max(glob.glob('ferramentas/blog/artigos/*.json'), key=os.path.getmtime)
+          print(json.load(open(arq, encoding='utf-8'))['h1'])
+          PY
+          )
+          BR="blog/rascunho-$(date +%Y%m%d)"
+          git config user.name "Blog Victorino (rascunho)"
+          git config user.email "noreply@users.noreply.github.com"
+          git checkout -b "$BR"
+          git add -A
+          git commit -m "Rascunho do blog: $TITULO"
+          git push origin "$BR"
+          gh pr create --base main --head "$BR" \
+            --title "Revisar artigo: $TITULO" \
+            --body "Artigo gerado pela fila de pautas. **Não publique sem revisar.** Confira: números e contas, afirmações sobre o app (só funcionalidades reais), ausência de promessa de rendimento, tom e português. Abra o Deploy Preview para ler a página. **Fazer o merge deste PR publica o artigo.** Depois do merge, peça a indexação da URL no Google Search Console."
