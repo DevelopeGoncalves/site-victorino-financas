@@ -19,7 +19,13 @@
 (function () {
   'use strict';
   try {
-    var ENDPOINT = 'https://melksngotmwkaydsvkgm.supabase.co/functions/v1/rastrear';
+    // Destino(s) dos eventos. Para ligar o OUTRO sistema, defina ANTES deste script (ex.: em js/config-rastreio.js):
+    //   window.VF_RASTREIO = { endpoints: ['https://seu-sistema/api/rastrear'] };
+    // 'endpoints' recebe os eventos ALEM do padrao; para trocar o padrao use { endpoint: '...' }.
+    // Formato do envio e lista de eventos: RASTREIO.md
+    var CFG = window.VF_RASTREIO || {};
+    var ENDPOINT = CFG.endpoint || 'https://melksngotmwkaydsvkgm.supabase.co/functions/v1/rastrear';
+    var DESTINOS = [ENDPOINT].concat(Array.isArray(CFG.endpoints) ? CFG.endpoints : []);
 
     var busca = location.search || '';
     var modoTeste = /[?&]rastreio=teste(&|$)/.test(busca);
@@ -86,12 +92,21 @@
         var corpo = { v: visitante, t: tipo, p: location.pathname };
         if (alvo) corpo.a = alvo;
         if (tipo === 'visita') corpo.o = origemDoAcesso();
+        try { document.dispatchEvent(new CustomEvent('vf:evento', { detail: corpo })); } catch (e) { /* ignorado */ }
         var texto = JSON.stringify(corpo);
-        // text/plain: o navegador manda direto, sem pré-verificação; o sendBeacon sobrevive à troca de página
-        if (navigator.sendBeacon && navigator.sendBeacon(ENDPOINT, new Blob([texto], { type: 'text/plain' }))) return;
-        fetch(ENDPOINT, { method: 'POST', body: texto, headers: { 'Content-Type': 'text/plain' }, keepalive: true, mode: 'no-cors' }).catch(function () {});
+        DESTINOS.forEach(function (url) {
+          // text/plain: o navegador manda direto, sem pré-verificação; o sendBeacon sobrevive à troca de página
+          if (navigator.sendBeacon && navigator.sendBeacon(url, new Blob([texto], { type: 'text/plain' }))) return;
+          fetch(url, { method: 'POST', body: texto, headers: { 'Content-Type': 'text/plain' }, keepalive: true, mode: 'no-cors' }).catch(function () {});
+        });
       } catch (e) { /* ignorado de propósito */ }
     }
+
+    // API pública: window.vfRastrear('nome-do-clique') registra um clique pelo mesmo caminho
+    window.vfRastrear = function (nome) { enviar('clique', String(nome).toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 40)); };
+
+    // API publica: window.vfRastrear('nome-do-clique') registra um clique pelo mesmo caminho
+    window.vfRastrear = function (nome) { enviar('clique', String(nome).toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 40)); };
 
     // ---- 1) visita (uma por sessão do navegador) ----------------------------------------
     var jaContou = false;

@@ -138,7 +138,7 @@ def cabeca(title, desc, caminho, ld, noindex=False, tipo='website'):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/calculadora.css?v=20261214b">
+<link rel="stylesheet" href="/css/calculadora.css?v=20261215">
 <script type="application/ld+json">
 {json.dumps(ld, ensure_ascii=False, indent=1)}
 </script>
@@ -159,7 +159,8 @@ def topo(pfx):
 def rodape(extra_js=''):
     return f'''</main>
 <footer><div class="w"><p><b>Victorino Finanças</b> · Victorino Eng · Serra, ES</p><p><a href="/calculadoras/">Calculadoras</a> · <a href="/blog/">Blog</a> · <a href="/privacidade.html">Privacidade</a> · <a href="/termos.html">Termos de uso</a> · <a href="/excluir-conta.html">Excluir conta</a></p><p><a href="https://wa.me/5527992692229" rel="noopener" data-rastrear="rodape-whatsapp">WhatsApp (27) 99269-2229</a> · <a href="https://www.instagram.com/victorino.eng/" rel="noopener">Instagram @victorino.eng</a></p><p>© Victorino Finanças. Conteúdo educativo, não é recomendação de investimento. As simulações não garantem resultado.</p></div></footer>
-{extra_js}<script src="/js/rastreio.js" defer></script>
+{extra_js}<script src="/js/baixar-app.js?v=20261215" defer></script>
+<script src="/js/rastreio.js" defer></script>
 <script src="/js/medicao.js" defer></script>
 </body>
 </html>
