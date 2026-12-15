@@ -147,6 +147,40 @@
     };
   };
 
+  CALC['valor-livre'] = function () {
+    var r = n('renda'), fx = n('fixas'), g = n('guardar'), gs = n('gasto'), d = n('dias');
+    if (isNaN(g)) g = 0;
+    if (isNaN(gs)) gs = 0;
+    if (bad(r, fx, d) || r < 0 || fx < 0 || g < 0 || gs < 0 || d < 1) return null;
+    var livre = r - fx - g - gs, dia = livre / d;
+    return {
+      big: ['Você pode gastar por dia', brl.format(Math.max(dia, 0))],
+      items: [['Renda do mês', brl.format(r)], ['Contas fixas', brl.format(fx)], ['Para guardar', brl.format(g)], ['Já gasto no mês', brl.format(gs)], ['Valor Livre do mês', brl.format(livre)], ['Dias que faltam', dec.format(d)]].concat(livre < 0 ? [['Atenção', 'O mês já passou da renda em ' + brl.format(-livre)]] : []),
+      share: livre < 0 ? 'Fiz as contas: meu mês já passou da renda em ' + brl.format(-livre) + '. Calcule o seu Valor Livre:' : 'Pelo Método Valor Livre, posso gastar ' + brl.format(dia) + ' por dia até o fim do mês. Calcule o seu:'
+    };
+  };
+
+  CALC['regra-50-30-20'] = function () {
+    var r = n('renda');
+    if (bad(r) || r <= 0) return null;
+    return {
+      big: ['Poupança e dívidas (20%)', brl.format(r * 0.2)],
+      items: [['Renda líquida', brl.format(r)], ['Necessidades (50%)', brl.format(r * 0.5)], ['Desejos (30%)', brl.format(r * 0.3)], ['Poupança e dívidas (20%)', brl.format(r * 0.2)]],
+      share: 'Pela regra 50/30/20, com renda de ' + brl.format(r) + ': ' + brl.format(r * 0.5) + ' para necessidades, ' + brl.format(r * 0.3) + ' para desejos e ' + brl.format(r * 0.2) + ' para guardar. Calcule a sua:'
+    };
+  };
+
+  CALC['desconto'] = function () {
+    var p = n('preco'), d = n('desc');
+    if (bad(p, d) || p < 0 || d < 0 || d > 100) return null;
+    var f = p * (1 - d / 100);
+    return {
+      big: ['Preço final', brl.format(f)],
+      items: [['Preço original', brl.format(p)], ['Desconto', pct(d)], ['Você economiza', brl.format(p - f)]],
+      share: brl.format(p) + ' com ' + pct(d) + ' de desconto fica ' + brl.format(f) + ' (economia de ' + brl.format(p - f) + '). Calcule o seu desconto:'
+    };
+  };
+
   // ---- salário líquido. TABELAS 2026: confira na Receita Federal / Previdência e atualize aqui quando mudarem ----
   var TAB = {
     inss: [[1621.00, 0.075], [2902.84, 0.09], [4354.27, 0.12], [8475.55, 0.14]],

@@ -158,7 +158,7 @@ def topo(pfx):
 
 def rodape(extra_js=''):
     return f'''</main>
-<footer><div class="w">© Victorino Finanças · Victorino Eng. Conteúdo educativo, não é recomendação de investimento. Simulações e exemplos não garantem resultado.</div></footer>
+<footer><div class="w"><p><b>Victorino Finanças</b> · Victorino Eng · Serra, ES</p><p><a href="/calculadoras/">Calculadoras</a> · <a href="/blog/">Blog</a> · <a href="/privacidade.html">Privacidade</a> · <a href="/termos.html">Termos de uso</a> · <a href="/excluir-conta.html">Excluir conta</a></p><p><a href="https://wa.me/5527992692229" rel="noopener" data-rastrear="rodape-whatsapp">WhatsApp (27) 99269-2229</a> · <a href="https://www.instagram.com/victorino.eng/" rel="noopener">Instagram @victorino.eng</a></p><p>© Victorino Finanças. Conteúdo educativo, não é recomendação de investimento. As simulações não garantem resultado.</p></div></footer>
 {extra_js}<script src="/js/rastreio.js" defer></script>
 <script src="/js/medicao.js" defer></script>
 </body>
@@ -300,7 +300,7 @@ def pagina_indice(publicados, categoria=None):
     h += topo('blog')
     h += f'<nav class="bc" aria-label="Você está em"><a href="/">Início</a> › ' + (f'<a href="/blog/">Blog</a> › {h1}' if categoria else 'Blog') + '</nav>\n'
     h += f'<h1>{h1}</h1>\n<p class="lead">Finanças pessoais em português simples, com exemplos e contas conferidas. Aqui você aprende o <a href="/blog/{PILAR}/">Método Valor Livre</a>: saber quanto pode gastar hoje, sem planilha.</p>\n'
-    h += '<p class="chips"><a class="chip' + ('' if categoria else ' on') + '" href="/blog/">Todos</a>' + ''.join(f'<a class="chip{" on" if categoria == k else ""}" href="/blog/categoria/{k}/">{v}</a>' for k, v in CATEGORIAS.items()) + '</p>\n'
+    h += '<p class="chips"><a class="chip' + ('' if categoria else ' on') + '" href="/blog/">Todos</a>' + ''.join(f'<a class="chip{" on" if categoria == k else ""}" href="/blog/categoria/{k}/">{v}</a>' for k, v in CATEGORIAS.items() if any(a['categoria'] == k for a in publicados)) + '</p>\n'
     h += '<p><label class="sr" for="busca">Buscar no blog</label><input id="busca" type="search" placeholder="Buscar no blog (ex.: reserva, cartão, MEI)" autocomplete="off"></p>\n'
     if lista:
         h += '<ul class="posts" id="posts">\n' + '\n'.join(cartao_post(a) for a in lista) + '\n</ul>\n'
@@ -399,3 +399,7 @@ def construir(previa=False):
 
 if __name__ == '__main__':
     construir(previa='--previa' in sys.argv)
+
+# mantém os redirecionamentos (o build limpa as pastas do blog)
+import subprocess as _sp
+_sp.run([sys.executable, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'redirecionar.py')], check=True)

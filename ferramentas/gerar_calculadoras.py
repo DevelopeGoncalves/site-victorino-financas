@@ -64,9 +64,16 @@ CALCS = [
       nome='Quanto Guardar para Juntar 100 Mil', curto='Juntar 100 Mil', desc='Quanto guardar por mês para chegar a R$ 100 mil no prazo que você escolher.'),
  dict(key='reserva', slug='calculadora-reserva-de-emergencia', icon='reserva', grupo='Dia a dia',
       nome='Calculadora de Reserva de Emergência', curto='Reserva de Emergência', desc='Descubra quanto guardar para ficar protegido de imprevistos.'),
+
+ dict(key='valor-livre', slug='quanto-posso-gastar-por-dia', icon='reserva', grupo='Dia a dia',
+      nome='Quanto Posso Gastar por Dia?', curto='Quanto Posso Gastar por Dia', desc='O Método Valor Livre: descubra quanto sobra para gastar por dia no mês.'),
+ dict(key='regra-50-30-20', slug='regra-50-30-20-calculadora', icon='pct', grupo='Dia a dia',
+      nome='Calculadora da Regra 50/30/20', curto='Regra 50/30/20', desc='Divida sua renda em necessidades, desejos e poupança.'),
+ dict(key='desconto', slug='calculadora-desconto', icon='pct', grupo='Dia a dia',
+      nome='Calculadora de Desconto', curto='Desconto', desc='Veja o preço final e quanto você economiza com um desconto.'),
 ]
 BYKEY = {c['key']: c for c in CALCS}
-PFXMAP = {'juros-compostos':'compostos','juros-simples':'simples','taxa-equivalente':'taxa','quanto-guardar':'guardar','price':'price','sac':'sac','porcentagem':'pct','regra-de-tres':'tres','alcool-gasolina':'alcool','reserva':'reserva','salario-liquido':'salario','cem-mil':'cemmil'}
+PFXMAP = {'juros-compostos':'compostos','juros-simples':'simples','taxa-equivalente':'taxa','quanto-guardar':'guardar','price':'price','sac':'sac','porcentagem':'pct','regra-de-tres':'tres','alcool-gasolina':'alcool','reserva':'reserva','salario-liquido':'salario','cem-mil':'cemmil','valor-livre':'valorlivre','regra-50-30-20':'r503020','desconto':'desconto'}
 
 TITLE = {
  'juros-simples': 'Calculadora de Juros Simples Grátis',
@@ -80,6 +87,9 @@ TITLE = {
  'reserva': 'Calculadora de Reserva de Emergência',
  'salario-liquido': 'Calculadora de Salário Líquido 2026',
  'cem-mil': 'Quanto Guardar para Juntar 100 Mil',
+ 'valor-livre': 'Quanto Posso Gastar por Dia? Calcule',
+ 'regra-50-30-20': 'Calculadora da Regra 50/30/20',
+ 'desconto': 'Calculadora de Desconto Online',
 }
 
 def F(id, label, value='', step='any', mode='decimal', min_='0', extra=''):
@@ -281,6 +291,63 @@ P['reserva'] = dict(
 )
 
 
+
+P['valor-livre'] = dict(
+ h1='Quanto posso gastar por dia?',
+ lead='Descubra quanto sobra para gastar por dia até o fim do mês. É o Método Valor Livre: renda, menos o que já está comprometido, dividido pelos dias que faltam.',
+ meta='Calculadora de quanto posso gastar por dia: informe renda, contas fixas e o que já gastou e veja seu Valor Livre diário. Grátis, sem cadastro.',
+ campos=[F('renda', 'Renda do mês (R$)', '5000'), F('fixas', 'Contas fixas do mês (R$)', '2200'), F('guardar', 'Quanto quer guardar (R$)', '500'), F('gasto', 'Já gasto no mês, fora as fixas (R$)', '600'), F('dias', 'Dias que faltam no mês (contando hoje)', '20', step='1', mode='numeric')],
+ secoes=[
+  ('O que é o Valor Livre?', '<p>Valor Livre é o dinheiro que <strong>realmente pode ser gasto</strong> no mês, depois de separar as contas fixas e o que você quer guardar. Dividido pelos dias que faltam, vira o valor que você pode gastar <strong>por dia</strong> sem estourar o orçamento. É o método que o app Victorino Finanças usa para mostrar, todo dia, quanto você pode gastar hoje.</p>'),
+  ('Como calcular', '<p><strong>Valor Livre por dia = (renda − contas fixas − quanto quer guardar − o que já gastou) ÷ dias que faltam.</strong></p><p>Exemplo: renda de R$ 5.000, fixas de R$ 2.200, guardar R$ 500 e R$ 600 já gastos. Sobram 5.000 − 2.200 − 500 − 600 = <strong>R$ 1.700</strong>. Com 20 dias pela frente, são 1.700 ÷ 20 = <strong>R$ 85 por dia</strong>.</p>'),
+  ('Como usar a calculadora', '<ol><li>Informe sua <strong>renda do mês</strong> e as <strong>contas fixas</strong> (aluguel, parcelas, contas de casa).</li><li>Diga <strong>quanto quer guardar</strong> e o que <strong>já gastou</strong> fora das fixas.</li><li>Informe os <strong>dias que faltam</strong> no mês.</li><li>Veja quanto pode gastar por dia. Se der negativo, o mês já está estourado e vale cortar gastos.</li></ol><p>No <a href="' + PLAY + '" rel="noopener" data-rastrear="calc-valorlivre-texto-play">Victorino Finanças</a> esse número se atualiza sozinho a cada gasto lançado, em 2 toques ou por voz.</p>'),
+ ],
+ faq=[
+  ('Como saber quanto posso gastar por dia?', 'Subtraia da renda as contas fixas, o valor que quer guardar e o que já gastou, e divida o resultado pelos dias que faltam no mês. Com R$ 1.700 sobrando e 20 dias, são R$ 85 por dia.'),
+  ('O que é o Método Valor Livre?', 'É um jeito de organizar o dinheiro olhando para o que sobra por dia, e não para uma planilha cheia de categorias. O app Victorino Finanças calcula esse valor automaticamente.'),
+  ('E se o resultado der negativo?', 'Significa que o que já foi gasto mais o que está comprometido passou da renda do mês. Revise os gastos variáveis e reduza ou adie despesas até o próximo mês.'),
+  ('Preciso contar o que quero guardar?', 'Sim. Separar a meta de poupança antes de gastar evita que ela vire "o que sobrou", que quase sempre é zero.'),
+ ],
+ rel=['reserva', 'regra-50-30-20', 'salario-liquido'],
+)
+
+P['regra-50-30-20'] = dict(
+ h1='Calculadora da Regra 50/30/20',
+ lead='Divida sua renda líquida em 50% para necessidades, 30% para desejos e 20% para poupança e dívidas.',
+ meta='Calculadora da regra 50/30/20: informe sua renda líquida e veja quanto vai para necessidades, desejos e poupança. Grátis, sem cadastro.',
+ campos=[F('renda', 'Renda líquida do mês (R$)', '4000')],
+ secoes=[
+  ('O que é a regra 50/30/20?', '<p>É uma referência simples de orçamento: <strong>50%</strong> da renda líquida para <strong>necessidades</strong> (moradia, comida, transporte, saúde, contas), <strong>30%</strong> para <strong>desejos</strong> (lazer, assinaturas, restaurantes) e <strong>20%</strong> para <strong>poupança, investimentos e quitação de dívidas</strong>.</p><p>Não é lei: serve de ponto de partida. Quem tem aluguel pesado ou renda baixa muitas vezes passa de 50% em necessidades e precisa ajustar.</p>'),
+  ('Exemplo', '<p>Com renda líquida de <strong>R$ 4.000</strong>: necessidades R$ 2.000, desejos R$ 1.200 e poupança R$ 800.</p>'),
+  ('Como usar a calculadora', '<ol><li>Digite sua <strong>renda líquida</strong> (o que cai na conta).</li><li>Veja o valor de cada grupo.</li><li>Compare com seus gastos reais e ajuste onde estiver passando.</li></ol><p>Para saber o que você realmente gasta em cada grupo, o <a href="' + PLAY + '" rel="noopener" data-rastrear="calc-r503020-texto-play">Victorino Finanças</a> organiza seus gastos por categoria.</p>'),
+ ],
+ faq=[
+  ('O que é a regra 50/30/20?', 'É uma divisão da renda líquida em 50% para necessidades, 30% para desejos e 20% para poupança e dívidas.'),
+  ('A regra 50/30/20 serve para todo mundo?', 'É uma referência, não uma regra rígida. Com renda baixa ou custo de moradia alto, as necessidades podem passar de 50% e as proporções precisam ser adaptadas.'),
+  ('Uso a renda bruta ou a líquida?', 'A líquida: o valor que realmente cai na sua conta depois de impostos e descontos.'),
+  ('Dívidas entram em qual grupo?', 'A parcela mínima obrigatória entra em necessidades. O que você paga a mais para quitar mais rápido entra nos 20%.'),
+ ],
+ rel=['valor-livre', 'reserva', 'salario-liquido'],
+)
+
+P['desconto'] = dict(
+ h1='Calculadora de Desconto',
+ lead='Informe o preço e o percentual de desconto e veja o preço final e quanto você economiza.',
+ meta='Calculadora de desconto online: veja o preço final e a economia com qualquer porcentagem de desconto. Grátis, sem cadastro.',
+ campos=[F('preco', 'Preço original (R$)', '250'), F('desc', 'Desconto (%)', '15')],
+ secoes=[
+  ('Como calcular um desconto', '<p><strong>Preço final = preço original × (1 − desconto ÷ 100).</strong> A economia é o preço original menos o final.</p><p>Exemplo: um produto de R$ 250 com 15% de desconto custa 250 × 0,85 = <strong>R$ 212,50</strong>, e você economiza <strong>R$ 37,50</strong>.</p>'),
+  ('Como usar a calculadora', '<ol><li>Digite o <strong>preço original</strong>.</li><li>Informe o <strong>percentual de desconto</strong>.</li><li>Veja o preço final e a economia.</li></ol><p>Antes de comprar, veja se o valor cabe no seu dia: a calculadora <a href="/quanto-posso-gastar-por-dia/">Quanto posso gastar por dia</a> ajuda.</p>'),
+  ('Cuidado com descontos', '<ul><li>Desconto grande sobre preço inflado não é economia.</li><li>Parcelar sem juros não é o mesmo que ter o desconto à vista: compare.</li><li>Só é economia se você já ia comprar aquilo.</li></ul>'),
+ ],
+ faq=[
+  ('Como calcular desconto de 10%?', 'Multiplique o preço por 0,90. Para R$ 200, o preço final é R$ 180 e a economia é R$ 20.'),
+  ('Como calcular o preço final com desconto?', 'Preço final = preço original × (1 − desconto ÷ 100). Com R$ 250 e 15%, o preço final é R$ 212,50.'),
+  ('Como descobrir a porcentagem de desconto?', 'Divida a diferença entre o preço original e o final pelo original e multiplique por 100. De R$ 250 para R$ 212,50, o desconto é 15%.'),
+ ],
+ rel=['porcentagem', 'valor-livre', 'regra-de-tres'],
+)
+
 # ---------- salário líquido (tabelas 2026: CONFERIR na fonte oficial) ----------
 INSS_FAIXAS = [(1621.00, .075), (2902.84, .09), (4354.27, .12), (8475.55, .14)]
 IRRF_TAB = [(2428.80, 0, 0), (2826.65, .075, 182.16), (3751.05, .15, 394.16), (4664.68, .225, 675.49), (float('inf'), .275, 908.73)]
@@ -412,8 +479,8 @@ def cta(pfx, titulo, texto):
 
 def fim():
     return '''</main>
-<footer><div class="w">© Victorino Finanças · Victorino Eng. Conteúdo educativo, não é recomendação de investimento. As simulações não garantem resultado.</div></footer>
-<script src="/js/calculadoras.js?v=20261214b" defer></script>
+<footer><div class="w"><p><b>Victorino Finanças</b> · Victorino Eng · Serra, ES</p><p><a href="/calculadoras/">Calculadoras</a> · <a href="/blog/">Blog</a> · <a href="/privacidade.html">Privacidade</a> · <a href="/termos.html">Termos de uso</a> · <a href="/excluir-conta.html">Excluir conta</a></p><p><a href="https://wa.me/5527992692229" rel="noopener" data-rastrear="rodape-whatsapp">WhatsApp (27) 99269-2229</a> · <a href="https://www.instagram.com/victorino.eng/" rel="noopener">Instagram @victorino.eng</a></p><p>© Victorino Finanças. Conteúdo educativo, não é recomendação de investimento. As simulações não garantem resultado.</p></div></footer>
+<script src="/js/calculadoras.js?v=20261215" defer></script>
 <script src="/js/rastreio.js" defer></script>
 <script src="/js/medicao.js" defer></script>
 </body>
@@ -482,7 +549,7 @@ def hub():
     faq = [
      ('As calculadoras do Victorino Finanças são gratuitas?', 'Sim. Todas as calculadoras são gratuitas, funcionam direto no navegador e não pedem cadastro.'),
      ('Os resultados das calculadoras são garantidos?', 'Não. São simulações para fins educativos. Taxas, impostos, tarifas e inflação mudam o resultado real, e rendimento passado ou simulado não garante rendimento futuro.'),
-     ('Quais calculadoras estão disponíveis?', 'Juros compostos, juros simples, conversor de taxa anual e mensal, quanto guardar por mês, financiamento pela Tabela Price e pelo SAC, porcentagem, regra de três, álcool ou gasolina e reserva de emergência.'),
+     ('Quais calculadoras estão disponíveis?', 'Juros compostos, juros simples, conversor de taxa anual e mensal, quanto guardar por mês, financiamento pela Tabela Price e pelo SAC, porcentagem, desconto, regra de três, álcool ou gasolina, salário líquido, reserva de emergência, regra 50/30/20 e quanto posso gastar por dia.'),
     ]
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "CollectionPage", "name": "Calculadoras Financeiras", "url": SITE + "/calculadoras/", "inLanguage": "pt-BR", "description": desc, "publisher": {"@id": SITE + "/#org"}},
@@ -510,7 +577,7 @@ def hub():
     h += cta('hub', 'Quer controlar seus gastos todo dia?', 'No Victorino Finanças você lança um gasto em 2 toques e vê quanto pode gastar hoje, sem planilha. Teste 7 dias grátis, sem cartão.')
     h += '<article>\n<h2>Para que servem as calculadoras financeiras</h2>\n<p>Calculadoras financeiras ajudam a tomar decisões com números: quanto um investimento pode render, quanto uma parcela vai pesar no orçamento, quanto guardar por mês para chegar a uma meta ou se vale mais abastecer com álcool ou gasolina.</p>\n<p>Aqui você encontra ferramentas para <strong>investimentos e juros</strong> (juros compostos, juros simples, conversão de taxas e meta mensal), <strong>financiamentos</strong> (Tabela Price e SAC) e <strong>contas do dia a dia</strong> (porcentagem, regra de três, combustível e reserva de emergência).</p>\n<p>Todas são simulações educativas. Elas não garantem rendimento e não substituem a orientação de um profissional. Para colocar os números em prática, comece sabendo quanto sobra no seu mês.</p>\n</article>\n'
     h += '<section aria-labelledby="h-faq"><h2 id="h-faq">Perguntas frequentes</h2>\n' + '\n'.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q, a in faq) + '\n</section>\n'
-    h += '</main>\n<footer><div class="w">© Victorino Finanças · Victorino Eng. Conteúdo educativo, não é recomendação de investimento.</div></footer>\n<script src="/js/rastreio.js" defer></script>\n<script src="/js/medicao.js" defer></script>\n</body>\n</html>\n'
+    h += '</main>\n<footer><div class="w"><p><b>Victorino Finanças</b> · Victorino Eng · Serra, ES</p><p><a href="/calculadoras/">Calculadoras</a> · <a href="/blog/">Blog</a> · <a href="/privacidade.html">Privacidade</a> · <a href="/termos.html">Termos de uso</a> · <a href="/excluir-conta.html">Excluir conta</a></p><p><a href="https://wa.me/5527992692229" rel="noopener" data-rastrear="rodape-whatsapp">WhatsApp (27) 99269-2229</a> · <a href="https://www.instagram.com/victorino.eng/" rel="noopener">Instagram @victorino.eng</a></p><p>© Victorino Finanças. Conteúdo educativo, não é recomendação de investimento. As simulações não garantem resultado.</p></div></footer>\n<script src="/js/rastreio.js" defer></script>\n<script src="/js/medicao.js" defer></script>\n</body>\n</html>\n'
     os.makedirs(f'{ROOT}/calculadoras', exist_ok=True)
     open(f'{ROOT}/calculadoras/index.html', 'w').write(h)
 hub()

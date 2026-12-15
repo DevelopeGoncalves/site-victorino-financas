@@ -2,7 +2,7 @@
    Só empurra eventos para window.dataLayer. Não cria conta nem ID de medição.
    Para ativar: instale o snippet do GTM (ou gtag) no <head> e crie no GTM gatilhos de
    "Evento personalizado" com estes nomes:
-     vf_calculou · vf_compartilhou · vf_clicou_google_play · vf_clicou_testar_7_dias · vf_clique
+     vf_calculou · vf_compartilhou · vf_clicou_google_play · vf_clicou_testar_7_dias · vf_leu_artigo · vf_clique
    Campos enviados: vf_alvo (nome do botão) e vf_pagina (caminho da página). */
 (function () {
   'use strict';
@@ -29,4 +29,20 @@
       else if (a.getAttribute('href') === '#baixar' && /7 dias/i.test(a.textContent)) enviar('vf_clicou_testar_7_dias', 'home');
     } catch (err) { /* ignorado */ }
   }, true);
+
+  /* leu o artigo até o fim (evento vf_leu_artigo) */
+  try {
+    if (/^\/blog\/[^/]+\/$/.test(location.pathname) && 'IntersectionObserver' in window) {
+      var art = document.querySelector('article');
+      if (art) {
+        var fim = document.createElement('span');
+        fim.setAttribute('aria-hidden', 'true');
+        art.appendChild(fim);
+        var io = new IntersectionObserver(function (es) {
+          if (es[0].isIntersecting) { enviar('vf_leu_artigo', location.pathname); io.disconnect(); }
+        });
+        io.observe(fim);
+      }
+    }
+  } catch (e) { /* ignorado */ }
 })();

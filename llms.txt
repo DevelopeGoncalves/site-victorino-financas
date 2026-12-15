@@ -12,7 +12,9 @@
 ## Preço e teste
 - 7 dias grátis, sem cartão
 - Disponível na Google Play: https://play.google.com/store/apps/details?id=br.com.victorinoeng.financas&hl=pt_BR
-- Versão para iOS ainda não publicada
+- Planos anuais: Essencial R$ 319 por ano e Completo R$ 399 por ano
+- iPhone: a publicação na App Store está em processo; por enquanto use pelo navegador em https://app.victorinofinancas.com.br
+- Recursos: lançar gasto em 2 toques ou por voz, Valor Livre (quanto pode gastar por dia), contas fixas e calendário, cartões e faturas, metas, família com login separado, importar extrato OFX, assistente com IA
 
 ## Páginas principais
 - [Início](https://victorinofinancas.com.br/): apresentação do app
@@ -30,6 +32,9 @@
 - [Calculadora de Salário Líquido](https://victorinofinancas.com.br/calculadora-salario-liquido): Estime INSS, Imposto de Renda e o salário que cai na conta.
 - [Quanto Guardar para Juntar 100 Mil](https://victorinofinancas.com.br/quanto-guardar-para-juntar-100-mil): Quanto guardar por mês para chegar a R$ 100 mil no prazo que você escolher.
 - [Calculadora de Reserva de Emergência](https://victorinofinancas.com.br/calculadora-reserva-de-emergencia): Descubra quanto guardar para ficar protegido de imprevistos.
+- [Quanto Posso Gastar por Dia?](https://victorinofinancas.com.br/quanto-posso-gastar-por-dia): O Método Valor Livre: descubra quanto sobra para gastar por dia no mês.
+- [Calculadora da Regra 50/30/20](https://victorinofinancas.com.br/regra-50-30-20-calculadora): Divida sua renda em necessidades, desejos e poupança.
+- [Calculadora de Desconto](https://victorinofinancas.com.br/calculadora-desconto): Veja o preço final e quanto você economiza com um desconto.
 
 Todas as calculadoras são simulações educativas, sem garantia de rendimento.
 
