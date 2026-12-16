@@ -85,3 +85,13 @@ a:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible,su
 footer a{display:inline-block;padding:10px 4px}
 summary{min-height:44px;display:flex;align-items:center}
 input,select{min-height:44px}
+/* barra fixa de download (celular) */
+.barra-app{position:fixed;left:8px;right:8px;bottom:8px;z-index:50;display:none;align-items:center;gap:10px;background:#fff;border:1px solid var(--lime);border-radius:16px;padding:8px 8px 8px 10px;box-shadow:0 6px 24px rgba(30,50,0,.22)}
+.barra-app.on{display:flex}
+.barra-app img{border-radius:10px;flex:none}
+.barra-app p{margin:0;min-width:0;flex:1;line-height:1.25;font-size:.8rem;color:var(--mut)}
+.barra-app p b{display:block;color:var(--txt);font-size:.9rem}
+.barra-app .btn{flex:none;padding:10px 16px}
+.barra-app button{flex:none;border:0;background:none;font-size:1.5rem;line-height:1;color:var(--mut);padding:4px 8px;cursor:pointer}
+body:has(.barra-app.on){padding-bottom:84px}
+@media(min-width:900px){.barra-app{display:none!important}}

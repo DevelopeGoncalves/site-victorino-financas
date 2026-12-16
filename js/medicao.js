@@ -43,9 +43,16 @@
       var cod = Object.keys(ut).map(function (k) { return k + '=' + encodeURIComponent(ut[k]); }).join('&');
       var aplicar = function () {
         document.querySelectorAll('a[href]').forEach(function (a) {
-          var h = a.href || '';
-          if (/play\.google\.com\/store\/apps/.test(h) && h.indexOf('referrer=') < 0) a.href = h + (h.indexOf('?') < 0 ? '?' : '&') + 'referrer=' + encodeURIComponent(cod);
-          else if (/(app\.victorinofinancas\.com\.br|victorinofinance\.netlify\.app\/financa)/.test(h) && h.indexOf('utm_') < 0) a.href = h + (h.indexOf('?') < 0 ? '?' : '&') + cod;
+          try {
+            var u = new URL(a.href);
+            if (u.hostname === 'play.google.com' && u.pathname.indexOf('/store/apps') === 0) {
+              if (u.searchParams.get('referrer') !== cod) { u.searchParams.set('referrer', cod); a.href = u.toString(); }
+            } else if (u.hostname === 'app.victorinofinancas.com.br' || (u.hostname === 'victorinofinance.netlify.app' && u.pathname.indexOf('/financa') === 0)) {
+              var mudou = false;
+              Object.keys(ut).forEach(function (k) { if (u.searchParams.get(k) !== ut[k]) { u.searchParams.set(k, ut[k]); mudou = true; } });
+              if (mudou) a.href = u.toString();
+            }
+          } catch (e2) { /* ignorado */ }
         });
       };
       aplicar();
