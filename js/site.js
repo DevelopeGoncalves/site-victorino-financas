@@ -10,9 +10,9 @@ const CONFIG = {
     googlePlay: 'https://play.google.com/store/apps/details?id=br.com.victorinoeng.financas&hl=pt_BR',
     webApp: 'https://victorinofinance.netlify.app/financa',
     whatsapp: '5527992692229', // só números, com DDI e DDD
-    privacidade: 'https://victorinofinance.netlify.app/privacidade',
-    termos: 'https://victorinofinance.netlify.app/termos',
-    excluirConta: 'https://victorinofinance.netlify.app/excluir-conta',
+    privacidade: '/privacidade.html',
+    termos: '/termos.html',
+    excluirConta: '/excluir-conta.html',
   },
   // preço do plano ANUAL (o mesmo que está em Ajustes do painel)
   precos: {

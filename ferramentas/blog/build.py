@@ -138,7 +138,7 @@ def cabeca(title, desc, caminho, ld, noindex=False, tipo='website'):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/calculadora.css?v=20261214b">
+<link rel="stylesheet" href="/css/calculadora.css?v=20261216">
 <script type="application/ld+json">
 {json.dumps(ld, ensure_ascii=False, indent=1)}
 </script>
@@ -149,7 +149,7 @@ def cabeca(title, desc, caminho, ld, noindex=False, tipo='website'):
 def topo(pfx):
     return f'''<body>
 <header class="top"><div class="w">
-<a class="brand" href="/"><img src="/img/icone.png" width="32" height="32" alt="Logo do app Victorino Finanças"><span>Victorino Finanças</span></a>
+<a class="brand" href="/"><img src="/img/icone-64.webp" width="32" height="32" alt="Logo do app Victorino Finanças"><span>Victorino Finanças</span></a>
 <nav class="topnav" aria-label="Principal"><a href="/calculadoras/">Calculadoras</a><a href="/blog/">Blog</a><a class="btn sec" href="{PLAY}" rel="noopener" data-rastrear="{pfx}-googleplay">Baixar na Google Play</a></nav>
 </div></header>
 <main class="w">
@@ -331,17 +331,8 @@ def rss(publicados):
 
 
 def atualiza_sitemap(publicados):
-    p = os.path.join(RAIZ, 'sitemap.xml')
-    s = open(p, encoding='utf-8').read()
-    s = re.sub(r'  <url><loc>' + re.escape(SITE) + r'/blog/[^<]*</loc>.*?</url>\n', '', s)
-    novas = f'  <url><loc>{SITE}/blog/</loc><lastmod>{date.today().isoformat()}</lastmod></url>\n' if publicados else ''
-    for k in CATEGORIAS:
-        if any(a['categoria'] == k for a in publicados):
-            novas += f'  <url><loc>{SITE}/blog/categoria/{k}/</loc><lastmod>{date.today().isoformat()}</lastmod></url>\n'
-    for a in publicados:
-        novas += f'  <url><loc>{SITE}/blog/{a["slug"]}/</loc><lastmod>{a.get("data_atualizacao") or a.get("data_publicacao") or a["data"]}</lastmod></url>\n'
-    s = s.replace('</urlset>', novas + '</urlset>')
-    open(p, 'w', encoding='utf-8').write(s)
+    import subprocess
+    subprocess.run([sys.executable, os.path.join(RAIZ, 'ferramentas', 'sitemap.py')], check=True)
 
 
 def atualiza_llms(publicados):

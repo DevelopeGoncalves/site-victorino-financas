@@ -4,11 +4,7 @@ Mantém vivas URLs antigas/alternativas e as páginas legais. Rodado também pel
 import os
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://victorinofinancas.com.br'
-LEGAL = 'https://victorinofinance.netlify.app'
 MAPA = {
-    'privacidade.html': LEGAL + '/privacidade',
-    'termos.html': LEGAL + '/termos',
-    'excluir-conta.html': LEGAL + '/excluir-conta',
     'calculadora-porcentagem/index.html': SITE + '/calculadora-de-porcentagem/',
     'blog/como-sair-do-vermelho/index.html': SITE + '/blog/como-sair-do-vermelho-passo-a-passo-para-organizar-as-dividas/',
     'blog/valor-livre-o-que-e/index.html': SITE + '/blog/metodo-valor-livre-como-saber-quanto-voce-pode-gastar-hoje/',

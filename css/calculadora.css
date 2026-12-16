@@ -76,3 +76,12 @@ footer{margin:40px 0;padding-top:20px;border-top:1px solid var(--borda);color:va
 .pc-data{color:var(--mut);font-size:.78rem;margin-top:auto}
 input[type=search]{max-width:420px}
 figure{margin:0}blockquote{margin:0 0 .6em}
+
+/* acessibilidade: foco visível em tudo e área de toque mínima de 44px */
+a:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--verde);outline-offset:2px}
+.btn{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+.chip{min-height:44px;display:inline-flex;align-items:center}
+.topnav>a:not(.btn){min-height:44px;display:inline-flex;align-items:center}
+footer a{display:inline-block;padding:10px 4px}
+summary{min-height:44px;display:flex;align-items:center}
+input,select{min-height:44px}

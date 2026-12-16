@@ -451,7 +451,7 @@ def head(title, desc, path, extra_ld, ogimg=True):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/calculadora.css?v=20261214b">
+<link rel="stylesheet" href="/css/calculadora.css?v=20261216">
 <script type="application/ld+json">
 {json.dumps(extra_ld, ensure_ascii=False, indent=1)}
 </script>
@@ -463,7 +463,7 @@ ORG = {"@type": "Organization", "@id": SITE + "/#org", "name": "Victorino Finan�
 def topo():
     return f'''<body{{BODY}}>
 <header class="top"><div class="w">
-<a class="brand" href="/"><img src="/img/icone.png" width="32" height="32" alt="Logo do app Victorino Finanças"><span>Victorino Finanças</span></a>
+<a class="brand" href="/"><img src="/img/icone-64.webp" width="32" height="32" alt="Logo do app Victorino Finanças"><span>Victorino Finanças</span></a>
 <nav class="topnav" aria-label="Principal"><a href="/calculadoras/">Calculadoras</a><a href="/blog/">Blog</a><a class="btn sec" href="{PLAY}" rel="noopener" data-rastrear="{{PFX}}-googleplay">Baixar na Google Play</a></nav>
 </div></header>
 <main class="w">
@@ -508,7 +508,7 @@ def page(c):
     title = TITLE[k] + ' | Victorino Finanças'
     assert len(title) <= 60, (title, len(title))
     assert len(d['meta']) <= 155, (k, len(d['meta']))
-    path = '/' + c['slug']
+    path = '/' + c['slug'] + '/'
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "WebApplication", "name": c['nome'], "url": SITE + path, "applicationCategory": "FinanceApplication", "operatingSystem": "Qualquer navegador", "inLanguage": "pt-BR", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}, "description": d['meta'], "publisher": {"@id": SITE + "/#org"}},
         {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in d['faq']]},
@@ -553,7 +553,7 @@ def hub():
     ]
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "CollectionPage", "name": "Calculadoras Financeiras", "url": SITE + "/calculadoras/", "inLanguage": "pt-BR", "description": desc, "publisher": {"@id": SITE + "/#org"}},
-        {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": n + 1, "name": c['nome'], "url": SITE + '/' + c['slug']} for n, c in enumerate(CALCS)]},
+        {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": n + 1, "name": c['nome'], "url": SITE + '/' + c['slug'] + '/'} for n, c in enumerate(CALCS)]},
         {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},
         ORG,
         {"@type": "BreadcrumbList", "itemListElement": [
@@ -583,11 +583,12 @@ def hub():
 hub()
 
 # ---------- sitemap, llms ----------
-urls = [SITE + '/', SITE + '/calculadoras/', SITE + '/blog/'] + [SITE + '/' + c['slug'] for c in CALCS]
-open(f'{ROOT}/sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>{u}</loc><lastmod>{HOJE}</lastmod></url>\n' for u in urls) + '</urlset>\n')
 ll = open(f'{ROOT}/llms.txt').read().split('## Páginas principais')[0]
 ll += '## Páginas principais\n- [Início](' + SITE + '/): apresentação do app\n- [Blog](' + SITE + '/blog/): artigos de educação financeira e do Método Valor Livre\n- [Calculadoras financeiras](' + SITE + '/calculadoras/): todas as calculadoras gratuitas, sem cadastro\n'
 for c in CALCS:
-    ll += f'- [{c["nome"]}]({SITE}/{c["slug"]}): {c["desc"]}\n'
-ll += '\nTodas as calculadoras são simulações educativas, sem garantia de rendimento.\n'
+    ll += f'- [{c["nome"]}]({SITE}/{c["slug"]}/): {c["desc"]}\n'
+ll += '\nTodas as calculadoras são simulações educativas, sem garantia de rendimento.\n\n## Páginas legais\n- [Política de Privacidade](' + SITE + '/privacidade.html)\n- [Termos de Uso](' + SITE + '/termos.html)\n- [Como excluir a conta](' + SITE + '/excluir-conta.html)\n'
 open(f'{ROOT}/llms.txt', 'w').write(ll)
+
+import subprocess, sys
+subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'sitemap.py')], check=True)
